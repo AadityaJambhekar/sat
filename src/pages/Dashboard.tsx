@@ -13,7 +13,7 @@ export default function Dashboard() {
   return (
     <div className="mx-auto max-w-5xl animate-fade-in px-4 py-8">
       <h1 className="text-2xl font-bold" style={{ color: 'var(--text)' }}>
-        Welcome back 👋
+        Welcome back
       </h1>
       <p className="mt-1 text-sm" style={{ color: 'var(--text-muted)' }}>
         {questions.length} official Hard-difficulty SAT Math questions loaded from the College Board Question Bank.
@@ -21,14 +21,13 @@ export default function Dashboard() {
 
       <div className="mt-5 grid grid-cols-2 gap-3 sm:grid-cols-4">
         {[
-          { label: 'XP', value: progress.xp, icon: '⚡' },
-          { label: 'Day streak', value: progress.streakDays, icon: '🔥' },
-          { label: 'Accuracy', value: `${pct}%`, icon: '🎯' },
-          { label: 'Bookmarked', value: progress.bookmarked.length, icon: '★' },
+          { label: 'XP', value: progress.xp },
+          { label: 'Day streak', value: progress.streakDays },
+          { label: 'Accuracy', value: `${pct}%` },
+          { label: 'Bookmarked', value: progress.bookmarked.length },
         ].map((s) => (
           <div key={s.label} className="rounded-xl border p-4" style={{ background: 'var(--surface)', borderColor: 'var(--border)' }}>
-            <div className="text-xl">{s.icon}</div>
-            <div className="mt-1 text-xl font-bold" style={{ color: 'var(--text)' }}>
+            <div className="text-xl font-bold" style={{ color: 'var(--text)' }}>
               {s.value}
             </div>
             <div className="text-xs" style={{ color: 'var(--text-muted)' }}>
@@ -44,8 +43,7 @@ export default function Dashboard() {
           className="rounded-xl border p-5 transition hover:-translate-y-0.5 hover:shadow-md"
           style={{ background: 'var(--brand-soft)', borderColor: 'var(--brand)' }}
         >
-          <div className="text-2xl">🎯</div>
-          <div className="mt-2 font-semibold" style={{ color: 'var(--text)' }}>
+          <div className="font-semibold" style={{ color: 'var(--text)' }}>
             Start Practicing
           </div>
           <p className="mt-1 text-xs" style={{ color: 'var(--text-muted)' }}>
@@ -57,8 +55,7 @@ export default function Dashboard() {
           className="rounded-xl border p-5 transition hover:-translate-y-0.5 hover:shadow-md"
           style={{ background: 'var(--surface)', borderColor: 'var(--border)' }}
         >
-          <div className="text-2xl">📐</div>
-          <div className="mt-2 font-semibold" style={{ color: 'var(--text)' }}>
+          <div className="font-semibold" style={{ color: 'var(--text)' }}>
             Formula Sheet
           </div>
           <p className="mt-1 text-xs" style={{ color: 'var(--text-muted)' }}>
@@ -92,7 +89,7 @@ export default function Dashboard() {
         className="mt-8 flex flex-wrap items-center gap-3 rounded-xl border p-4 text-sm"
         style={{ background: 'var(--surface-2)', borderColor: 'var(--border)', color: 'var(--text-muted)' }}
       >
-        <span>💡 Tip: the graphing calculator and scratchpad are available from the sidebar on every page.</span>
+        <span>Tip: the graphing calculator and scratchpad are available from the sidebar on every page, and directly on each question.</span>
       </div>
     </div>
   )

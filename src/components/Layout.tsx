@@ -3,12 +3,13 @@ import { useTools } from '../hooks/useTools'
 import { useTheme } from '../hooks/useTheme'
 import DesmosCalculator from './DesmosCalculator'
 import Scratchpad from './Scratchpad'
+import { CalculatorIcon, ChartIcon, HomeIcon, MoonIcon, PencilIcon, RulerIcon, SunIcon, TargetIcon } from './Icons'
 
 const navItems = [
-  { to: '/', label: 'Dashboard', icon: '🏠', end: true },
-  { to: '/practice', label: 'Practice', icon: '🎯', end: false },
-  { to: '/formulas', label: 'Formula Sheet', icon: '📐', end: false },
-  { to: '/stats', label: 'Progress', icon: '📊', end: false },
+  { to: '/', label: 'Dashboard', Icon: HomeIcon, end: true },
+  { to: '/practice', label: 'Practice', Icon: TargetIcon, end: false },
+  { to: '/formulas', label: 'Formula Sheet', Icon: RulerIcon, end: false },
+  { to: '/stats', label: 'Progress', Icon: ChartIcon, end: false },
 ]
 
 export default function Layout() {
@@ -48,7 +49,7 @@ export default function Layout() {
                 color: isActive ? 'var(--brand)' : 'var(--text)',
               })}
             >
-              <span>{item.icon}</span>
+              <item.Icon />
               {item.label}
             </NavLink>
           ))}
@@ -63,14 +64,14 @@ export default function Layout() {
             className="flex items-center gap-2.5 rounded-lg px-3 py-2 text-left text-sm font-medium hover:bg-black/5 dark:hover:bg-white/5"
             style={{ color: calcOpen ? 'var(--brand)' : 'var(--text)' }}
           >
-            📈 Calculator
+            <CalculatorIcon /> Calculator
           </button>
           <button
             onClick={toggleScratchpad}
             className="flex items-center gap-2.5 rounded-lg px-3 py-2 text-left text-sm font-medium hover:bg-black/5 dark:hover:bg-white/5"
             style={{ color: scratchpadOpen ? 'var(--brand)' : 'var(--text)' }}
           >
-            📝 Scratchpad
+            <PencilIcon /> Scratchpad
           </button>
         </div>
 
@@ -79,7 +80,8 @@ export default function Layout() {
           className="mt-auto flex items-center gap-2.5 rounded-lg px-3 py-2 text-left text-sm font-medium hover:bg-black/5 dark:hover:bg-white/5"
           style={{ color: 'var(--text)' }}
         >
-          {theme === 'dark' ? '☀️ Light mode' : '🌙 Dark mode'}
+          {theme === 'dark' ? <SunIcon /> : <MoonIcon />}
+          {theme === 'dark' ? 'Light mode' : 'Dark mode'}
         </button>
       </aside>
 
@@ -91,15 +93,15 @@ export default function Layout() {
         <span className="text-base font-bold" style={{ color: 'var(--text)' }}>
           Prepwise
         </span>
-        <div className="flex gap-1">
-          <button onClick={toggleCalc} className="rounded-md px-2 py-1 text-lg">
-            📈
+        <div className="flex items-center gap-1" style={{ color: 'var(--text)' }}>
+          <button onClick={toggleCalc} className="rounded-md p-2" aria-label="Calculator">
+            <CalculatorIcon />
           </button>
-          <button onClick={toggleScratchpad} className="rounded-md px-2 py-1 text-lg">
-            📝
+          <button onClick={toggleScratchpad} className="rounded-md p-2" aria-label="Scratchpad">
+            <PencilIcon />
           </button>
-          <button onClick={toggleTheme} className="rounded-md px-2 py-1 text-lg">
-            {theme === 'dark' ? '☀️' : '🌙'}
+          <button onClick={toggleTheme} className="rounded-md p-2" aria-label="Toggle theme">
+            {theme === 'dark' ? <SunIcon /> : <MoonIcon />}
           </button>
         </div>
       </div>
@@ -117,10 +119,10 @@ export default function Layout() {
             key={item.to}
             to={item.to}
             end={item.end}
-            className="flex flex-col items-center px-2 py-1 text-[10px] font-medium"
+            className="flex flex-col items-center gap-0.5 px-2 py-1 text-[10px] font-medium"
             style={({ isActive }) => ({ color: isActive ? 'var(--brand)' : 'var(--text-muted)' })}
           >
-            <span className="text-lg">{item.icon}</span>
+            <item.Icon />
             {item.label}
           </NavLink>
         ))}

@@ -1,13 +1,15 @@
 import type { Question } from '../types'
 
-// Sourced from the official College Board Question Bank export (Hard difficulty, SAT Math),
-// extracted via OCR. A small number of low-quality/figure-dependent items were excluded.
+// Sourced from the official College Board Question Bank export (Hard difficulty, SAT Math).
+// `images` are cropped page images from the original PDF, showing the question exactly as
+// typeset (through the answer choices, cropped before the correct answer / rationale).
 export const questions: Question[] = [
   {
     id: '85939da5',
     type: 'mcq',
     topic: 'data-analysis',
     difficulty: 'hard',
+    images: ['/questions/85939da5-1.jpg'],
     prompt: `Texting | Talks on cell | Does not talk on
 behavior | phone daily | cell phone daily | Total
 Medium [139 | 16 —| 0s
@@ -35,6 +37,7 @@ interval is equally likely. We can't be certain that the value is exactly 33%.`,
     topic: 'data-analysis',
     difficulty: 'hard',
     standardIds: ['S-ID.3'],
+    images: ['/questions/d3b9c8d8-1.jpg'],
     prompt: `Group1 -t___ | +4
 Group 2 t+ }-——_
 —+—+—_+—+++"+} +++"
@@ -63,6 +66,7 @@ Choice D is incorrect and may result from conceptual or calculation errors.`,
     topic: 'data-analysis',
     difficulty: 'hard',
     standardIds: ['S-ID.5'],
+    images: ['/questions/d4413871-1.jpg'],
     prompt: `ee ee
 ee eee
 Human blood can be classified into four common blood types—A, B, AB, and O. It is also characterized by the presence (+) or absence (-) of
@@ -96,6 +100,7 @@ yields 8 = x.`,
     topic: 'data-analysis',
     difficulty: 'hard',
     standardIds: ['S-ID.3'],
+    images: ['/questions/f6c18a66-1.jpg'],
     prompt: `For data set A, the table summarizes the distribution of the number of deliveries received by an office each day during a period of 11 days.
 
 Deliveries | Days
@@ -130,6 +135,7 @@ Choice D is incorrect and may result from conceptual or calculation errors.`,
     topic: 'data-analysis',
     difficulty: 'hard',
     standardIds: ['S-ID.3'],
+    images: ['/questions/190be2fc-1.jpg'],
     prompt: `Data set A consists of 10 positive integers less than 60. The list shown gives 9 of the integers from data set A.
 
 43, 45, 44, 43, 38, 39, 40, 46, 40
@@ -152,6 +158,7 @@ from data set Ais 52.`,
     topic: 'data-analysis',
     difficulty: 'hard',
     standardIds: ['S-ID.3'],
+    images: ['/questions/c178d4da-1.jpg'],
     prompt: `Data set A Data set B
 Value
 frequency frequency
@@ -182,6 +189,7 @@ Choice D is incorrect and may result from conceptual or calculation errors.`,
     topic: 'data-analysis',
     difficulty: 'hard',
     standardIds: ['S-ID.3'],
+    images: ['/questions/457d2f2c-1.jpg'],
     prompt: `A data set of 27 different numbers has a mean of 33 and a median of 33. A new data set is created by adding 7 to each number in the original
 data set that is greater than the median and subtracting 7 from each number in the original data set that is less than the median. Which of the
 following measures does NOT have the same value in both the original and new data sets?`,
@@ -208,6 +216,7 @@ changes.`,
     type: 'mcq',
     topic: 'data-analysis',
     difficulty: 'hard',
+    images: ['/questions/d6af3572-1.jpg'],
     prompt: `a ¥ Minimum Wage
 3
 B8
@@ -245,6 +254,7 @@ increments given on the x-axis to incorrectly interpret the slope of the line of
     type: 'gridin',
     topic: 'data-analysis',
     difficulty: 'hard',
+    images: ['/questions/89ff6a0a-1.jpg'],
     prompt: `For 100 buttons, the table summarizes the distribution by group and diameter.
 Diameter (millimeters)
 Less than | 99 Greater
@@ -278,6 +288,7 @@ examples of ways to enter a correct answer.`,
     topic: 'data-analysis',
     difficulty: 'hard',
     standardIds: ['G-MG.2'],
+    images: ['/questions/3638f413-1.jpg'],
     prompt: `Jeremy deposited x dollars in his investment account on January 1, 2001. The amount of money in the account doubled each year until
 Jeremy had 480 dollars in his investment account on January 1, 2005. What is the value of x ?`,
     correctAnswer: `30`,
@@ -291,6 +302,7 @@ Simplifying x(2*) =480 gives 16x = 480. Therefore, x = 30.`,
     topic: 'data-analysis',
     difficulty: 'hard',
     standardIds: ['S-ID.3'],
+    images: ['/questions/1142af44-1.jpg'],
     prompt: `Value | Frequency
 pt toa
 | 5 | oa
@@ -314,6 +326,7 @@ Choices B, C, and D are incorrect and may result from misinterpreting the set of
     topic: 'data-analysis',
     difficulty: 'hard',
     standardIds: ['S-ID.3'],
+    images: ['/questions/1e8ccffd-1.jpg'],
     prompt: `The mean score of 8 players in a basketball game was 14.5 points. If the highest individual score is removed, the mean score of the remaining 7
 players becomes 12 points. What was the highest score?`,
     choices: [
@@ -339,6 +352,7 @@ group of 8 scores, then the mean score of the remaining 7 players is a or approx
     type: 'mcq',
     topic: 'data-analysis',
     difficulty: 'hard',
+    images: ['/questions/1e1027a7-1.jpg'],
     prompt: `Ice Cream Sales
 1,000
 ool | | TT tT Tt Tol
@@ -376,6 +390,7 @@ Choice C is incorrect and may result from misidentifying the y-coordinate of the
     topic: 'data-analysis',
     difficulty: 'hard',
     standardIds: ['G-MG.2'],
+    images: ['/questions/8637294f-1.jpg'],
     prompt: `If 4 = 6.7 and th = 26.8, what is the value of n?`,
     correctAnswer: `0625,1/16`,
     rationale: `The correct answer is .0625. It's given that 4a = 6.7 and 7 = 26.8. The equation 4a = 6.7 can be rewritten as (4)(4) = 6.7. Dividing both
@@ -389,6 +404,7 @@ enter a correct answer.`,
     type: 'mcq',
     topic: 'data-analysis',
     difficulty: 'hard',
+    images: ['/questions/308084c5-1.jpg'],
     prompt: `Sample | Percent in favor | Margin of error
 ee
 The results of two random samples of votes for a proposition are shown above. The samples were selected from the same population, and the
@@ -416,6 +432,7 @@ population. Therefore, sample A is not likely to have a larger sample size.`,
     topic: 'data-analysis',
     difficulty: 'hard',
     standardIds: ['G-MG.2'],
+    images: ['/questions/7d721177-1.jpg'],
     prompt: `The density of a certain type of wood is 353 kilograms per cubic meter. A sample of this type of wood is in the shape of a cube and has a mass
 of 345 kilograms. To the nearest hundredth of a meter, what is the length of one edge of this sample?`,
     choices: [
@@ -440,6 +457,7 @@ Choices A, C, and D are incorrect and may result from conceptual or calculation 
     type: 'gridin',
     topic: 'data-analysis',
     difficulty: 'hard',
+    images: ['/questions/585de39a-1.jpg'],
     prompt: `On May 10, 2015, there were 83 million Internet subscribers in Nigeria. The major Internet providers were MTN, Globacom, Airtel, Etisalat, and
 Visafone. By September 30, 2015, the number of Internet subscribers in Nigeria had increased to 97 million. If an Internet subscriber in Nigeria on
 September 30, 2015, is selected at random, the probability that the person selected was an MTN subscriber is 0.43. There were p million MTN
@@ -460,6 +478,7 @@ equation by 97 yields p = (0.43)(97) = 41.71, which, to the nearest integer, is 
     topic: 'data-analysis',
     difficulty: 'hard',
     standardIds: ['S-ID.3'],
+    images: ['/questions/4ff597db-1.jpg'],
     prompt: `The mean amount of time that the 20 employees of a construction company have worked for the company is 6.7 years. After one of the
 employees leaves the company, the mean amount of time that the remaining employees have worked for the company is reduced to 6.25 years.
 How many years did the employee who left the company work for the company?`,
@@ -484,6 +503,7 @@ were still 20 employees, rather than 19, at the company after the employee left.
     type: 'gridin',
     topic: 'data-analysis',
     difficulty: 'hard',
+    images: ['/questions/6a715bed-1.jpg'],
     prompt: `The table summarizes the distribution of age and assigned group for 90 participants in a study.
 0-9 10-19 20+
 Total
@@ -506,6 +526,7 @@ enter a correct answer.`,
     type: 'gridin',
     topic: 'data-analysis',
     difficulty: 'hard',
+    images: ['/questions/ed6b7e5f-1.jpg'],
     prompt: `The table gives the distribution of topping and type of crust for customer orders at a pizza place.
 Type of crust
 Topping Thin Thick
@@ -527,6 +548,7 @@ to enter a correct answer.`,
     topic: 'data-analysis',
     difficulty: 'hard',
     standardIds: ['G-MG.2'],
+    images: ['/questions/61f61789-1.jpg'],
     prompt: `To study the moisture content in a group of trees, samples from the trunk of each tree were taken from 25 trees and cut in the shape of a cube.
 The length of the edge of one of these cubes is 2.00 centimeters. If this cube has a mass of 2.56 grams, what is the density of this cube, in
 grams per cubic centimeter?`,
@@ -544,6 +566,7 @@ ee Ly or .32 grams per cubic centimeter. Note that .32 and 8/25 are examples of 
     topic: 'data-analysis',
     difficulty: 'hard',
     standardIds: ['G-MG.2'],
+    images: ['/questions/1b96c116-1.jpg'],
     prompt: `Arectangle has an area of 3,168 square inches. What is the area, in square feet, of this rectangle? (1 foot = 12 inches)`,
     choices: [
       `22`,
@@ -563,6 +586,7 @@ Choice D is incorrect and may result from conceptual or calculation errors.`,
     type: 'mcq',
     topic: 'data-analysis',
     difficulty: 'hard',
+    images: ['/questions/5dc386fb-1.jpg'],
     prompt: `The table below shows the distribution of US states according to whether they have a state-level sales tax and a state-level income tax.
 
 2013 State-Level Taxes
@@ -588,6 +612,7 @@ state-level income tax.`,
     type: 'gridin',
     topic: 'data-analysis',
     difficulty: 'hard',
+    images: ['/questions/014c47ab-1.jpg'],
     prompt: `| [site a] siteB | Total
 The table shows the distribution of two types of flowers at two different sites. If a flower represented in the table is selected at random, what is
 the probability of selecting a flower from site A, given that the flower is a tulip? (Express your answer as a decimal or fraction, not as a percent.)`,
@@ -602,6 +627,7 @@ which can be written as 3, or a Note that 35/50, 7/10, and .7 are examples of wa
     topic: 'data-analysis',
     difficulty: 'hard',
     standardIds: ['S-ID.3'],
+    images: ['/questions/98958ae8-1.jpg'],
     prompt: `Data set A consists of the heights of 75 objects and has a mean of 25 meters. Data set B consists of the heights of 50 objects and has a mean
 of 65 meters. Data set C consists of the heights of the 125 objects from data sets A and B. What is the mean, in meters, of data set C?`,
     correctAnswer: `41`,
@@ -621,6 +647,7 @@ meters, of data set Cis 41.`,
     type: 'mcq',
     topic: 'data-analysis',
     difficulty: 'hard',
+    images: ['/questions/f496d2c0-1.jpg'],
     prompt: `The table shows the distribution of rooms in a certain facility by seating capacity.
 Seatin .
 19 Proportion
@@ -662,6 +689,7 @@ Choice D is incorrect and may result from conceptual or calculation errors.`,
     type: 'mcq',
     topic: 'data-analysis',
     difficulty: 'hard',
+    images: ['/questions/e821a26d-1.jpg'],
     prompt: `The scatterplot below shows the amount of electric energy generated, in millions of megawatt-hours, by nuclear sources over a 10-year period.
 Electric Energy
 y Generated by Nuclear Sources
@@ -698,6 +726,7 @@ coordinate.`,
     topic: 'data-analysis',
     difficulty: 'hard',
     standardIds: ['S-ID.3'],
+    images: ['/questions/9d935bd8-1.jpg'],
     prompt: `Percent of Residents Who Earned
 a Bachelor's Degree or Higher
 State | Percent of residents
@@ -729,6 +758,7 @@ unordered list.`,
     type: 'mcq',
     topic: 'data-analysis',
     difficulty: 'hard',
+    images: ['/questions/da978ee6-1.jpg'],
     prompt: `A researcher surveyed a random sample of 1,020 people from a certain city to estimate the percentage of people who support a recently
 announced proposal. From the survey, the researcher estimated that 86% of people from the city support this proposal, with an associated
 margin of error of 2.13%. The researcher repeated the survey with a random sample of people from the city that was double the original sample
@@ -753,6 +783,7 @@ Choice C is incorrect and may result from conceptual errors.`,
     type: 'mcq',
     topic: 'data-analysis',
     difficulty: 'hard',
+    images: ['/questions/9ba3e283-1.jpg'],
     prompt: `In State X, Mr. Camp's eighth-grade class consisting of 26 students was surveyed and 34.6 percent of the students reported that they had at least
 two siblings. The average eighth-grade class size in the state is 26. If the students in Mr. Camp's class are representative of students in the
 state’s eighth-grade classes and there are 1,800 eighth-grade classes in the state, which of the following best estimates the number of
@@ -781,6 +812,7 @@ too. Choice D is incorrect because 46,800 is the estimated total number of eight
     type: 'mcq',
     topic: 'data-analysis',
     difficulty: 'hard',
+    images: ['/questions/79137c1b-1.jpg'],
     prompt: `Size and Sale Price
 y of Houses in Town H
 ¥ 400
@@ -820,6 +852,7 @@ result from correctly calculating the slope of a line of best fit but incorrectl
     topic: 'data-analysis',
     difficulty: 'hard',
     standardIds: ['S-ID.3'],
+    images: ['/questions/54d93874-1.jpg'],
     prompt: `ia Masses (kilograms)
 fnarew] 24 [25 | 36 | a1 | 25 | 27 |
 ‘wera |x | 91 | 27 [29 | a8 | 28 |
@@ -840,6 +873,7 @@ correct answer.`,
     type: 'mcq',
     topic: 'data-analysis',
     difficulty: 'hard',
+    images: ['/questions/af142f8d-1.jpg'],
     prompt: `| Amount invested | Balance increase
 
 Account A $500 6% annual interest
@@ -872,6 +906,7 @@ the $25 per year that Account B earns.`,
     topic: 'data-analysis',
     difficulty: 'hard',
     standardIds: ['G-MG.2'],
+    images: ['/questions/20b69297-1.jpg'],
     prompt: `Anita created a batch of green paint by mixing 2 ounces of blue paint with 3 ounces of yellow paint. She must mix a second batch using the
 same ratio of blue and yellow paint as the first batch. If she uses 5 ounces of blue paint for the second batch, how much yellow paint should
 Anita use?`,
@@ -904,6 +939,7 @@ Choices A, B, and C are incorrect and may result from incorrectly interpreting t
     topic: 'data-analysis',
     difficulty: 'hard',
     standardIds: ['S-ID.3'],
+    images: ['/questions/94237701-1.jpg'],
     prompt: `For a certain computer game, individuals receive an integer score that ranges from 2 through 10. The table below shows the frequency
 distribution of the scores of the 9 players in group A and the 11 players in group B.
 
@@ -931,6 +967,7 @@ scores for group B is therefore 6. The median score for group B is 6 — 5 = 1 m
     type: 'mcq',
     topic: 'data-analysis',
     difficulty: 'hard',
+    images: ['/questions/9d95e7ad-1.jpg'],
     prompt: `Total Protein and Total Fat
 for Eight Sandwiches
 
@@ -971,6 +1008,7 @@ calculating the slope.`,
     topic: 'data-analysis',
     difficulty: 'hard',
     standardIds: ['G-MG.2'],
+    images: ['/questions/11b06e35-1.jpg'],
     prompt: `The density of a certain solid substance is 813 kilograms per cubic meter. A sample of this substance is in the shape of a cube, where each edge
 has a length of 0.60 meters. To the nearest whole number, what is the mass, in kilograms, of this sample?`,
     choices: [
@@ -994,6 +1032,7 @@ Choice D is incorrect and may result from conceptual or calculation errors.`,
     topic: 'data-analysis',
     difficulty: 'hard',
     standardIds: ['S-ID.3'],
+    images: ['/questions/cf2be18d-1.jpg'],
     prompt: `a, 26, 29, b, 31, 47,
 
 For the given data set, the data values are listed in ascending order, where a, b, and care constants. For this data set, the mean is 36, the median
@@ -1022,6 +1061,7 @@ Choice D is incorrect and may result from conceptual or calculation errors.`,
     topic: 'data-analysis',
     difficulty: 'hard',
     standardIds: ['G-MG.2'],
+    images: ['/questions/d6456c7a-1.jpg'],
     prompt: `A certain park has an area of 11,863,808 square yards. What is the area, in square miles, of this park? (1 mile = 1,760 yards)`,
     choices: [
       `1.96`,
@@ -1044,6 +1084,7 @@ miles.`,
     topic: 'geometry-trig',
     difficulty: 'hard',
     standardIds: ['G-SRT.4', 'G-SRT.6', 'G-SRT.7', 'G-SRT.8'],
+    images: ['/questions/2c3aefc9-1.jpg'],
     prompt: `Q R
 P Ss
 Note: Figure not drawn to scale.
@@ -1071,6 +1112,7 @@ length of side QR is represented by the expression x + 8, it follows that the le
     topic: 'geometry-trig',
     difficulty: 'hard',
     standardIds: ['G-CO.8', 'G-SRT.1', 'G-SRT.4', 'G-SRT.5'],
+    images: ['/questions/e10d8313-1.jpg'],
     prompt: `PQ R S T OV
 W
 x
@@ -1096,6 +1138,7 @@ triangle angle sum theorem that the measure, in degrees, of 7TU R is 180 — 39 
     topic: 'geometry-trig',
     difficulty: 'hard',
     standardIds: ['G-CO.8', 'G-SRT.1', 'G-SRT.4', 'G-SRT.5'],
+    images: ['/questions/f88f27e5-1.jpg'],
     prompt: `Intersecting lines r, s, and t are shown below.
 106°
 x
@@ -1113,6 +1156,7 @@ Therefore, the value of xis 23+ /4=9/7.`,
     topic: 'geometry-trig',
     difficulty: 'hard',
     standardIds: ['G-CO.8', 'G-SRT.1', 'G-SRT.4', 'G-SRT.5'],
+    images: ['/questions/947a3cde-1.jpg'],
     prompt: `N Q
 M L-— TM| R
 In the figure above, (/Q and IVR intersect at point P WP = QP, and MMP = PR. what is the measure, in degrees, of Z Q//R ? (Disregard
@@ -1133,6 +1177,7 @@ ZQMR and ZNRM. Since both angles are equal, each of them has a measure of 30°.`
     topic: 'geometry-trig',
     difficulty: 'hard',
     standardIds: ['G-GPE.7', 'G-MG.1', 'G-SRT.1'],
+    images: ['/questions/deff8a2f-1.jpg'],
     prompt: `The circumference of the base of a right circular cylinder is 207 meters, and the height of the cylinder is 6 meters. What is the volume, in cubic
 meters, of the cylinder?`,
     choices: [
@@ -1158,6 +1203,7 @@ Choice D is incorrect. This is the result of using the diameter, not the radius,
     topic: 'geometry-trig',
     difficulty: 'hard',
     standardIds: ['G-MG.1', 'G-SRT.1'],
+    images: ['/questions/1fe41c6b-1.jpg'],
     prompt: `The table gives the areas and perimeters of two similar rectangles, where n is a constant.
 Area (square Perimeter
 inches) (inches)
@@ -1186,6 +1232,7 @@ Choice C is incorrect and may result from using the area scale factor instead of
     topic: 'geometry-trig',
     difficulty: 'hard',
     standardIds: ['G-SRT.4', 'G-SRT.6', 'G-SRT.7', 'G-SRT.8'],
+    images: ['/questions/27d075d8-1.jpg'],
     prompt: `For two acute angles, 7Q and ZR, cos (Q) = sin (R). The measures, in degrees, of Q and ZR are x + 52 and 4a + 13, respectively. What
 is the value of 2?`,
     choices: [
@@ -1210,6 +1257,7 @@ Choice D is incorrect and may result from conceptual or calculation errors.`,
     topic: 'geometry-trig',
     difficulty: 'hard',
     standardIds: ['G-CO.8', 'G-SRT.1', 'G-SRT.4', 'G-SRT.5'],
+    images: ['/questions/1dc7e423-1.jpg'],
     prompt: `In triangle ABC, the measure of angle A is 52° and AC' = 30. In triangle PQ R, the measure of angle P is 52° and PR = 120. Which
 additional piece of information is sufficient to prove that triangle ABC is similar to triangle PQ. R?`,
     choices: [
@@ -1237,6 +1285,7 @@ angle Q is 32°, which isn’t equal to any angle measure in triangle A BC, the 
     topic: 'geometry-trig',
     difficulty: 'hard',
     standardIds: ['G-SRT.4', 'G-SRT.6', 'G-SRT.7', 'G-SRT.8'],
+    images: ['/questions/bd87bc09-1.jpg'],
     prompt: `B
 
 /
@@ -1261,6 +1310,7 @@ By the Pythagorean Theorem, the relationship between the lengths of the sides of
     topic: 'geometry-trig',
     difficulty: 'hard',
     standardIds: ['G-CO.8', 'G-SRT.1', 'G-SRT.4', 'G-SRT.5'],
+    images: ['/questions/f7dbde16-1.jpg'],
     prompt: `In triangles LM N and RST, angles L and Reach have measure 60°, LN = 10, and RT’ = 30. Which additional piece of information is
 sufficient to prove that triangle [MN is similar to triangle RST?`,
     choices: [
@@ -1290,6 +1340,7 @@ Choice C is incorrect and may result from conceptual or calculation errors.`,
     topic: 'geometry-trig',
     difficulty: 'hard',
     standardIds: ['G-SRT.4', 'G-SRT.6', 'G-SRT.7', 'G-SRT.8'],
+    images: ['/questions/1429dcdf-1.jpg'],
     prompt: `Note: Figure not drawn to scale.
 
 In the triangle shown, what is the value of sin 2°?`,
@@ -1305,6 +1356,7 @@ correct answer.`,
     topic: 'geometry-trig',
     difficulty: 'hard',
     standardIds: ['G-SRT.4', 'G-SRT.6', 'G-SRT.7', 'G-SRT.8'],
+    images: ['/questions/c4a9c94d-1.jpg'],
     prompt: `B
 —-—
 A C
@@ -1327,6 +1379,7 @@ that 6.5 and 13/2 are examples of ways to enter a correct answer.`,
     topic: 'geometry-trig',
     difficulty: 'hard',
     standardIds: ['G-SRT.4', 'G-SRT.6', 'G-SRT.7', 'G-SRT.8'],
+    images: ['/questions/4c95c7d4-1.jpg'],
     prompt: `Agraphic designer is creating a logo for a company. The logo is shown in the figure above. The logo is in the shape of a trapezoid and consists
 of three congruent equilateral triangles. If the perimeter of the logo is 20 centimeters, what is the combined area of the shaded regions, in square
 centimeters, of the logo?`,
@@ -1368,6 +1421,7 @@ D is incorrect and may result from using a height of 4 for each triangle rather 
     topic: 'geometry-trig',
     difficulty: 'hard',
     standardIds: ['G-SRT.4', 'G-SRT.6', 'G-SRT.7', 'G-SRT.8'],
+    images: ['/questions/f389569d-1.jpg'],
     prompt: `What is the perimeter of an equilateral triangle with a height of 39\\/3?`,
     choices: [
       `117`,
@@ -1393,6 +1447,7 @@ Choice D is incorrect and may result from conceptual or calculation errors.`,
     topic: 'geometry-trig',
     difficulty: 'hard',
     standardIds: ['G-SRT.4', 'G-SRT.6', 'G-SRT.7', 'G-SRT.8'],
+    images: ['/questions/e3158182-1.jpg'],
     prompt: `Acute angle P has a measure of p radians, and acute angle T has a measure of t radians. The function gis defined by g(x) = p(8)” + 6t. If
 sin p = cost, which of the following represents the value g(0) in terms of t?`,
     choices: [
@@ -1416,6 +1471,7 @@ Choice C is incorrect and may result from conceptual or calculation errors.`,
     topic: 'geometry-trig',
     difficulty: 'hard',
     standardIds: ['G-CO.8', 'G-SRT.1', 'G-SRT.4', 'G-SRT.5'],
+    images: ['/questions/740bf79f-1.jpg'],
     prompt: `N
 
 NX
@@ -1444,6 +1500,7 @@ Choices A, B, and D are incorrect and may result from setting up incorrect ratio
     topic: 'geometry-trig',
     difficulty: 'hard',
     standardIds: ['G-GPE.7', 'G-MG.1', 'G-SRT.1'],
+    images: ['/questions/179edb12-1.jpg'],
     prompt: `Aright circular cone has a height of 22 centimeters (cm) and a base with a diameter of 18 cm. The volume of this cone is nz cm. What is
 the value of n?`,
     correctAnswer: `594`,
@@ -1459,6 +1516,7 @@ nm cm’. Therefore, the value of nis 594.`,
     topic: 'geometry-trig',
     difficulty: 'hard',
     standardIds: ['G-SRT.4', 'G-SRT.6', 'G-SRT.7', 'G-SRT.8'],
+    images: ['/questions/55bb437a-1.jpg'],
     prompt: `B
 \\.
 A Cc 3
@@ -1478,6 +1536,7 @@ of DE, whichis the side opposite to ZB, is3x2=6.`,
     topic: 'geometry-trig',
     difficulty: 'hard',
     standardIds: ['G-CO.8', 'G-SRT.1', 'G-SRT.4', 'G-SRT.5'],
+    images: ['/questions/fecc446d-1.jpg'],
     prompt: `Aline intersects two parallel lines, forming four acute angles and four obtuse angles. The measure of one of these eight angles is (7z — 250)°.
 
 The sum of the measures of four of the eight angles is k°. Which of the following could NOT be equivalent to k, for all values of x?`,
@@ -1514,6 +1573,7 @@ Choice D is incorrect. This is the sum of two angles with measure (7x _ 250)° a
     topic: 'geometry-trig',
     difficulty: 'hard',
     standardIds: ['G-CO.8', 'G-SRT.1', 'G-SRT.4', 'G-SRT.5'],
+    images: ['/questions/bd7f6e30-1.jpg'],
     prompt: `Ss
 
 >
@@ -1541,6 +1601,7 @@ from a calculation error.`,
     topic: 'geometry-trig',
     difficulty: 'hard',
     standardIds: ['G-GPE.7', 'G-MG.1', 'G-SRT.1'],
+    images: ['/questions/6708546e-1.jpg'],
     prompt: `Parallelogram ABC Dis similar to parallelogram PQ RS. The length of each side of parallelogram PQ RS is 2 times the length of its
 corresponding side of parallelogram ABCD. The area of parallelogram ABC'D is 5 square centimeters. What is the area, in square
 centimeters, of parallelogram PQ RS?`,
@@ -1566,6 +1627,7 @@ Choice D is incorrect and may result from conceptual or calculation errors.`,
     topic: 'geometry-trig',
     difficulty: 'hard',
     standardIds: ['G-SRT.4', 'G-SRT.6', 'G-SRT.7', 'G-SRT.8'],
+    images: ['/questions/98e02472-1.jpg'],
     prompt: `In right triangle XY Z, angles X and Z are acute angles. Point R lies on XZ such that Y Ris perpendicular to XZ. The measure of ZX ZY is
 a®, the measure of 7XY Ris b°, and the length of XY is 19. If sin a°= 3, what is the value of tan b°?`,
     correctAnswer: `2.4,12/5`,
@@ -1592,6 +1654,7 @@ that 12/5 and 2.4 are examples of ways to enter a correct answer.`,
     topic: 'geometry-trig',
     difficulty: 'hard',
     standardIds: ['G-MG.1', 'G-SRT.1'],
+    images: ['/questions/e6c557f9-1.jpg'],
     prompt: `The edge length, in inches, of cube Y is 4 the edge length, in inches, of cube X. The surface area, in square inches, of cube Y is n times the
 surface area, in square inches, of cube X. What is the value of n?`,
     choices: [
@@ -1626,6 +1689,7 @@ Choice D is incorrect and may result from conceptual or calculation errors.`,
     topic: 'geometry-trig',
     difficulty: 'hard',
     standardIds: ['G-SRT.4', 'G-SRT.6', 'G-SRT.7', 'G-SRT.8'],
+    images: ['/questions/568d66a7-1.jpg'],
     prompt: `An isosceles right triangle has a perimeter of 94 + 94,/2 inches. What is the length, in inches, of one leg of this triangle?`,
     choices: [
       `47`,
@@ -1655,6 +1719,7 @@ Choice D is incorrect and may result from conceptual or calculation errors.`,
     topic: 'geometry-trig',
     difficulty: 'hard',
     standardIds: ['G-CO.8', 'G-SRT.1', 'G-SRT.4', 'G-SRT.5'],
+    images: ['/questions/322a6dfe-1.jpg'],
     prompt: `Quadrilaterals PQRS and W XY Z are similar, where P, Q, and R correspond to W, X, and Y, respectively. The measure of 7S’ is 135°,
 PS = 45,and WZ = 9. What is the measure of 7 Z?`,
     choices: [
@@ -1677,6 +1742,7 @@ Choice C is incorrect. This is the supplement of the measure of ZZ, not the meas
     topic: 'geometry-trig',
     difficulty: 'hard',
     standardIds: ['G-GPE.7', 'G-MG.1', 'G-SRT.1'],
+    images: ['/questions/5b2b8866-1.jpg'],
     prompt: `A rectangular poster has an area of 360 square inches. A copy of the poster is made in which the length and width of the original poster are each
 increased by 20%. What is the area of the copy, in square inches?`,
     correctAnswer: `2592/5,518.4`,
@@ -1697,6 +1763,7 @@ poster plus 20% of the width of the original poster, which is equivalent to w + 
     topic: 'geometry-trig',
     difficulty: 'hard',
     standardIds: ['G-MG.1', 'G-SRT.1'],
+    images: ['/questions/dc71597b-1.jpg'],
     prompt: `1
 Aright circular cone has a volume of 3 JT cubic feet and a height of 9 feet. What is the radius, in feet, of the base of the cone?`,
     choices: [
@@ -1730,6 +1797,7 @@ instead of 7 = 0`,
     topic: 'geometry-trig',
     difficulty: 'hard',
     standardIds: ['G-CO.8', 'G-SRT.1', 'G-SRT.4', 'G-SRT.5'],
+    images: ['/questions/7ce2e728-1.jpg'],
     prompt: `For triangles ABC and FGH, angles B and G each measure 51°, the length of AB is 6, and the length of FG is 18. Which additional piece(s)
 of information is(are) sufficient to prove that triangle ABC is similar to triangle FG H?
 |. The measure of angle Ais equal to the measure of angle F’.
@@ -1762,6 +1830,7 @@ Choice D is incorrect and may result from conceptual or calculation errors.`,
     topic: 'geometry-trig',
     difficulty: 'hard',
     standardIds: ['G-SRT.4', 'G-SRT.6', 'G-SRT.7', 'G-SRT.8'],
+    images: ['/questions/6933b3d9-1.jpg'],
     prompt: `s
 12 a | 5
 
@@ -1778,6 +1847,7 @@ sine of its complementary angle, Cos( 7 RSW) = sin(Z WST). Therefore, cos( 7 RSW
     topic: 'geometry-trig',
     difficulty: 'hard',
     standardIds: ['G-SRT.4', 'G-SRT.6', 'G-SRT.7', 'G-SRT.8'],
+    images: ['/questions/6ab30ce3-1.jpg'],
     prompt: `Triangle ABC is similar to triangle DEF, where A corresponds to D and C' corresponds to F’. Angles C and F are right angles. If tan(A)
 = V3 and DF = 125, what is the length of DE?`,
     choices: [
@@ -1808,6 +1878,7 @@ Choice C is incorrect. This is the length of EF, not DE.`,
     topic: 'geometry-trig',
     difficulty: 'hard',
     standardIds: ['G-GPE.7', 'G-MG.1', 'G-SRT.1'],
+    images: ['/questions/73e1b793-1.jpg'],
     prompt: `Right rectangular prism P is similar to right rectangular prism Q. The volume of prism P is 972 cubic centimeters (cm3), and the volume of
 prism Q is 36 cm®. One edge of prism P has a length of 12 cm. What is the length, in cm, of the corresponding edge of prism Q?`,
     correctAnswer: `4`,
@@ -1825,6 +1896,7 @@ prism Q corresponding to the edge of prism P with a length of 12 cmis 2, or 4.`,
     topic: 'geometry-trig',
     difficulty: 'hard',
     standardIds: ['G-CO.8', 'G-SRT.1', 'G-SRT.4', 'G-SRT.5'],
+    images: ['/questions/5b4757df-1.jpg'],
     prompt: `In triangle RST, angle T is a right angle, point L lies on RS, point K lies on ST, and LK is parallel to RT. If the length of RT is 72 units, the
 length of LK is 24 units, and the area of triangle RST is 792 square units, what is the length of KT, in units?`,
     correctAnswer: `14.66,14.67,44/3`,
@@ -1846,6 +1918,7 @@ yields 2 = SK. Since the length of ST, 22, is the sum of the length of SK, 2 and
     topic: 'geometry-trig',
     difficulty: 'hard',
     standardIds: ['G-GPE.7', 'G-MG.1', 'G-SRT.1'],
+    images: ['/questions/9fdc4eaa-1.jpg'],
     prompt: `A right square pyramid has a total surface area of 70,560 square inches, and the combined surface area of the four lateral faces of this pyramid
 is 38,160 square inches. What is the height, in inches, of this pyramid?`,
     choices: [
@@ -1880,6 +1953,7 @@ Choice D is incorrect. This is the side length of the pyramid's base, not its he
     topic: 'geometry-trig',
     difficulty: 'hard',
     standardIds: ['G-GPE.7', 'G-MG.1', 'G-SRT.1'],
+    images: ['/questions/f6ca90cc-1.jpg'],
     prompt: `A right prism has a square base with side lengths of 10 inches. The height of the prism is 58 inches. What is the volume, in cubic inches, of the
 prism?`,
     correctAnswer: `5800`,
@@ -1894,6 +1968,7 @@ Therefore, the volume, in cubic inches, of the prism is 5,800.`,
     topic: 'geometry-trig',
     difficulty: 'hard',
     standardIds: ['G-CO.8', 'G-SRT.1', 'G-SRT.4', 'G-SRT.5'],
+    images: ['/questions/7a11ceea-1.jpg'],
     prompt: `¢ m
 B
 A
@@ -1931,6 +2006,7 @@ Choice C is incorrect and may result from conceptual errors.`,
     topic: 'geometry-trig',
     difficulty: 'hard',
     standardIds: ['G-CO.8', 'G-SRT.1', 'G-SRT.4', 'G-SRT.5'],
+    images: ['/questions/858809e7-1.jpg'],
     prompt: `’ A B
 |
 .
@@ -1973,6 +2049,7 @@ Choice D is incorrect and may result from conceptual or calculation errors.`,
     topic: 'geometry-trig',
     difficulty: 'hard',
     standardIds: ['G-SRT.4', 'G-SRT.6', 'G-SRT.7'],
+    images: ['/questions/7c25b0dc-1.jpg'],
     prompt: `The length of a rectangle’s diagonal is 3\\/ 17, and the length of the rectangle’s shorter side is 3. What is the length of the rectangle’s longer side?`,
     correctAnswer: `12`,
     rationale: `The correct answer is 12. The diagonal of a rectangle forms a right triangle, where the shorter side and the longer side of the rectangle are the
@@ -1991,6 +2068,7 @@ represents a length, which must be positive, the value of a is 12. Thus, the len
     topic: 'geometry-trig',
     difficulty: 'hard',
     standardIds: ['G-SRT.4', 'G-SRT.6', 'G-SRT.7', 'G-SRT.8'],
+    images: ['/questions/4fb972f2-1.jpg'],
     prompt: `In right triangle QRS, the length of hypotenuse SQ is 4\\/82 and the length of side Q Ris 4. What is the length of side RS?`,
     correctAnswer: `36`,
     rationale: `The correct answer is 36. It’s given that side SQ is the hypotenuse of right triangle Q RS. It's also given that the length of side SQ is 4/82 and
@@ -2007,6 +2085,7 @@ side RS. By the Pythagorean theorem, V4p= (4v 82) ,or 16 +b? — 1,312. Subtract
     topic: 'geometry-trig',
     difficulty: 'hard',
     standardIds: ['G-GPE.7', 'G-MG.1', 'G-SRT.1'],
+    images: ['/questions/93de3f84-1.jpg'],
     prompt: `The volume of right circular cylinder A is 22 cubic centimeters. What is the volume, in cubic centimeters, of a right circular cylinder with twice the
 radius and half the height of cylinder A?`,
     choices: [
@@ -2032,6 +2111,7 @@ the 2 in 2r when applying the volume formula. Choice D is incorrect and likely r
     topic: 'geometry-trig',
     difficulty: 'hard',
     standardIds: ['G-SRT.4', 'G-SRT.6', 'G-SRT.7', 'G-SRT.8'],
+    images: ['/questions/c6dff223-1.jpg'],
     prompt: `Triangle ABC is similar to triangle DEF, where angle A corresponds to angle D and angles C and F are right angles. The length of ABis 2.9
 times the length of DE. If tan A = a, what is the value of sin .D?`,
     correctAnswer: `7241,21/29`,
@@ -2053,6 +2133,7 @@ tan A = a the value of sin Dis . Note that 21/29, .7241, and 0.724 are examples 
     topic: 'geometry-trig',
     difficulty: 'hard',
     standardIds: ['G-GPE.7', 'G-MG.1', 'G-SRT.1'],
+    images: ['/questions/eb70d2d0-1.jpg'],
     prompt: `y
 10
 Lf | ft tg f | EP tt
@@ -2099,6 +2180,7 @@ to enter a correct answer.`,
     topic: 'geometry-trig',
     difficulty: 'hard',
     standardIds: ['G-GPE.7', 'G-MG.1', 'G-SRT.1'],
+    images: ['/questions/4757123b-1.jpg'],
     prompt: `Trapezoid A and trapezoid B are similar. The length of each side of trapezoid A is 41 times the length of the corresponding side of trapezoid B.
 The area of trapezoid A is how many times as large as the area of trapezoid B?`,
     correctAnswer: `1681`,
@@ -2113,6 +2195,7 @@ scale factor between the areas is 412, or 1,681. Therefore, the area of trapezoi
     topic: 'geometry-trig',
     difficulty: 'hard',
     standardIds: ['G-SRT.4', 'G-SRT.6', 'G-SRT.7', 'G-SRT.8'],
+    images: ['/questions/92eb236a-1.jpg'],
     prompt: `ea _ v3 ;
 In a right triangle, the tangent of one of the two acute angles is 30 What is the tangent of the other acute angle?`,
     choices: [
@@ -2147,6 +2230,7 @@ tangent of the angle described.`,
     topic: 'geometry-trig',
     difficulty: 'hard',
     standardIds: ['G-CO.8', 'G-SRT.1', 'G-SRT.4', 'G-SRT.5'],
+    images: ['/questions/17912810-1.jpg'],
     prompt: `r Ss
 a
 v°
@@ -2174,6 +2258,7 @@ enter a correct answer.`,
     topic: 'geometry-trig',
     difficulty: 'hard',
     standardIds: ['G-SRT.4', 'G-SRT.6', 'G-SRT.7', 'G-SRT.8'],
+    images: ['/questions/a67b9f88-1.jpg'],
     prompt: `Z|
 T S
 Note: Figure not drawn to scale.
@@ -2194,6 +2279,7 @@ of the hypotenuse is 53. Therefore, the value of sin Ris 2. Note that 52/53 or .
     topic: 'geometry-trig',
     difficulty: 'hard',
     standardIds: ['G-MG.1', 'G-SRT.1'],
+    images: ['/questions/f7e626b2-1.jpg'],
     prompt: `The dimensions of a right rectangular prism are 4 inches by 5 inches by 6 inches. What is the surface area, in square inches, of the prism?`,
     choices: [
       `30`,
@@ -2214,6 +2300,7 @@ adjacent rectangles without multiplying by 2. Choice C is incorrect. This is the
     topic: 'geometry-trig',
     difficulty: 'hard',
     standardIds: ['G-SRT.4', 'G-SRT.6', 'G-SRT.7', 'G-SRT.8'],
+    images: ['/questions/2be01bd9-1.jpg'],
     prompt: `Triangle ABC is similar to triangle DEF, where angle A corresponds to angle D and angle C’ corresponds to angle F’. Angles Cand F are
 right angles. If tan(A) = *2, what is the value of tan(E)?`,
     correctAnswer: `14,7/50`,
@@ -2230,6 +2317,7 @@ value of tan(E£) is x. Note that 7/50 and .14 are examples of ways to enter a c
     topic: 'geometry-trig',
     difficulty: 'hard',
     standardIds: ['G-SRT.4', 'G-SRT.6', 'G-SRT.7', 'G-SRT.8'],
+    images: ['/questions/dba6a25a-1.jpg'],
     prompt: `E
 Kk
 D
@@ -2257,6 +2345,7 @@ is 30.`,
     topic: 'geometry-trig',
     difficulty: 'hard',
     standardIds: ['G-SRT.4', 'G-SRT.6', 'G-SRT.7', 'G-SRT.8'],
+    images: ['/questions/053e5e9f-1.jpg'],
     prompt: `Q
 S
 25
@@ -2287,6 +2376,7 @@ Choice C is incorrect and may result from conceptual or calculation errors.`,
     topic: 'geometry-trig',
     difficulty: 'hard',
     standardIds: ['G-CO.8', 'G-SRT.1', 'G-SRT.4', 'G-SRT.5'],
+    images: ['/questions/1dacfb94-1.jpg'],
     prompt: `B
 ii
 A F Cc
@@ -2314,6 +2404,7 @@ this equation by 81 yields BE = 2(81), or BE = 54.`,
     topic: 'geometry-trig',
     difficulty: 'hard',
     standardIds: ['G-SRT.4', 'G-SRT.6', 'G-SRT.7', 'G-SRT.8'],
+    images: ['/questions/6c67dd47-1.jpg'],
     prompt: `Z
 xX Y
 Note: Figure not drawn to scale.
@@ -2341,6 +2432,7 @@ Choice D is incorrect and may result from conceptual or calculation errors.`,
     topic: 'geometry-trig',
     difficulty: 'hard',
     standardIds: ['G-SRT.4', 'G-SRT.6', 'G-SRT.7', 'G-SRT.8'],
+    images: ['/questions/14e7c1f4-1.jpg'],
     prompt: `For two acute angles, 7Q and ZR, cos(Q) = sin(R). The measures, in degrees, of 7Q and ZRare x + 61 and 4x + 4, respectively. What is
 the value of 2?`,
     choices: [
@@ -2366,6 +2458,7 @@ Choice D is incorrect and may result from conceptual or calculation errors.`,
     topic: 'geometry-trig',
     difficulty: 'hard',
     standardIds: ['G-CO.8', 'G-SRT.1', 'G-SRT.4', 'G-SRT.5'],
+    images: ['/questions/6a3fbec3-1.jpg'],
     prompt: `VAN
 A D ie
 Note: Figure not drawn to scale.
@@ -2383,6 +2476,7 @@ correct answer.`,
     topic: 'geometry-trig',
     difficulty: 'hard',
     standardIds: ['G-GPE.7', 'G-MG.1', 'G-SRT.1'],
+    images: ['/questions/459dd6c5-1.jpg'],
     prompt: `Triangles ABC and DE Fare similar. Each side length of triangle ABC iis 4 times the corresponding side length of triangle DEF. The area of
 triangle A BC is 270 square inches. What is the area, in square inches, of triangle DEF?`,
     correctAnswer: `135/8,16.87,16.88`,
@@ -2400,6 +2494,7 @@ enter a correct answer.`,
     topic: 'geometry-trig',
     difficulty: 'hard',
     standardIds: ['G-SRT.4', 'G-SRT.6', 'G-SRT.7', 'G-SRT.8'],
+    images: ['/questions/25da87f8-1.jpg'],
     prompt: `A triangle with angle measures 30°, 60°, and 90° has a perimeter of 18 +6,/ 3. What is the length of the longest side of the triangle?`,
     correctAnswer: `12`,
     rationale: `The correct answer is 12. It is given that the triangle has angle measures of 30°, 60°, and 90°, and so the triangle is a special right triangle. The
@@ -2416,6 +2511,7 @@ length of 2x, or 2(6), which is 12.`,
     topic: 'geometry-trig',
     difficulty: 'hard',
     standardIds: ['G-GPE.7', 'G-MG.1', 'G-SRT.1'],
+    images: ['/questions/310c87fe-1.jpg'],
     prompt: `A cube has a surface area of 54 square meters. What is the volume, in cubic meters, of the cube?`,
     choices: [
       `18`,
@@ -2436,6 +2532,7 @@ Choices A, C, and D are incorrect and may result from calculation errors.`,
     topic: 'advanced-math',
     difficulty: 'hard',
     standardIds: ['A-CED.1', 'A-CED.2', 'A-CED.3', 'A-REI.1', 'A-REI.10', 'A-SSE.1', 'A-SSE.3', 'F-BF.1', 'F-IF.9', 'F-LE.1', 'F-LE.2', 'F-LE.3', 'F-LE.5'],
+    images: ['/questions/512bd5b4-1.jpg'],
     prompt: `f (x) = 27(1.20)
 For the given function f, the value of f (x) increases by p% for every increase of x by 6. What is the value of p?`,
     correctAnswer: `44`,
@@ -2457,6 +2554,7 @@ every increase in the value of x by 6. It follows that the value of pis 44.`,
     topic: 'advanced-math',
     difficulty: 'hard',
     standardIds: ['A-CED.1', 'A-CED.2', 'A-CED.3', 'A-SSE.1', 'A-SSE.3', 'F-BF.1', 'F-BF.3', 'F-IF.1', 'F-IF.2', 'F-IF.4', 'F-IF.7', 'F-IF.8', 'F-IF.9', 'F-LE.1', 'F-LE.2', 'F-LE.3', 'F-LE.5'],
+    images: ['/questions/f01108a8-1.jpg'],
     prompt: `x+e
 y= FZ) —b
 How many times does the graph of the given equation in the xy-plane cross the x-axis, where a, b, and c are positive constants such that a > 7
@@ -2484,6 +2582,7 @@ Choice D is incorrect and may result from conceptual or calculation errors.`,
     topic: 'advanced-math',
     difficulty: 'hard',
     standardIds: ['A-CED.1', 'A-CED.2', 'A-CED.3', 'A-REI.1', 'A-REI.10', 'A-SSE.1', 'A-SSE.3', 'F-BF.1', 'F-IF.9', 'F-LE.1', 'F-LE.2', 'F-LE.3', 'F-LE.5'],
+    images: ['/questions/128c75e2-1.jpg'],
     prompt: `The function g is defined by g(x) = ial — 14, where a < 0. What is the product of g(15a) and g(7a)?`,
     correctAnswer: `609`,
     rationale: `The correct answer is 609. It's given that the function g is defined by g(x) = kl — 14, where a < 0. Substituting 15a for x in function g yields
@@ -2504,6 +2603,7 @@ follows that ca = —]. Substituting —1 for ia in g(7a) = 7(4) — 14 yields g
     topic: 'advanced-math',
     difficulty: 'hard',
     standardIds: ['A-CED.1', 'A-CED.2', 'A-CED.3', 'A-REI.1', 'A-REI.10', 'A-SSE.1', 'A-SSE.3', 'F-BF.1', 'F-BF.3', 'F-IF.8', 'F-IF.9', 'F-LE.1', 'F-LE.2', 'F-LE.3', 'F-LE.5'],
+    images: ['/questions/91e7ea5e-1.jpg'],
     prompt: `h(x) = 2-4)? -32
 
 The quadratic function h is defined as shown. In the xy-plane, the graph of Y= h(x) intersects the x-axis at the points (0,O)ana (t,0), where t
@@ -2532,6 +2632,7 @@ Choices A, B, and C are incorrect and may result from calculation errors.`,
     topic: 'advanced-math',
     difficulty: 'hard',
     standardIds: ['A-REI.1', 'A-REI.2'],
+    images: ['/questions/3a9d60b2-1.jpg'],
     prompt: `2|4 — a| + 3/4 — a] = 25
 What is the positive solution to the given equation?`,
     correctAnswer: `9`,
@@ -2547,6 +2648,7 @@ positive solution to the given equation is 9.`,
     topic: 'advanced-math',
     difficulty: 'hard',
     standardIds: ['A-CED.1', 'A-CED.2', 'A-CED.3', 'A-REI.1', 'A-REI.10', 'A-SSE.1', 'A-SSE.3', 'F-BF.1', 'F-BF.3', 'F-IF.4', 'F-IF.7', 'F-IF.8', 'F-IF.9', 'F-LE.1', 'F-LE.2', 'F-LE.3', 'F-LE.5'],
+    images: ['/questions/ebed7dc6-1.jpg'],
     prompt: `An auditorium has seats for 1,800 people. Tickets to attend a show at the auditorium currently cost $4.00. For each $1.00 increase to the ticket
 
 price, 100 fewer tickets will be sold. This situation can be modeled by the equation y = —100x? + 1,400z + 7,200, where x represents the
@@ -2585,6 +2687,7 @@ Choice D is incorrect and may result from conceptual or calculation errors.`,
     topic: 'advanced-math',
     difficulty: 'hard',
     standardIds: ['A-REI.1', 'A-REI.2'],
+    images: ['/questions/fe3d783a-1.jpg'],
     prompt: `In the xyplane, a line with equation 2y = 4.5 intersects a parabola at exactly one point. If the parabola has equation y = —Aax? + ba, where b
 is a positive constant, what is the value of b?`,
     correctAnswer: `6`,
@@ -2603,6 +2706,7 @@ is positive, so the value of bis 6.`,
     topic: 'advanced-math',
     difficulty: 'hard',
     standardIds: ['A-CED.1', 'A-CED.2', 'A-CED.3', 'A-REI.1', 'A-REI.10', 'F-BF.3', 'F-IF.4', 'F-IF.7', 'F-IF.8', 'F-IF.9', 'F-LE.1', 'F-LE.2', 'F-LE.3', 'F-LE.5'],
+    images: ['/questions/a9084ca4-1.jpg'],
     prompt: `f(z) = 9,000(0.66)”
 
 The given function f models the number of advertisements a company sent to its clients each year, where x represents the number of years
@@ -2643,6 +2747,7 @@ Choice C is incorrect and may result from conceptual or calculation errors.`,
     topic: 'advanced-math',
     difficulty: 'hard',
     standardIds: ['A-SSE.3', 'N-RN.2'],
+    images: ['/questions/371cbf6b-1.jpg'],
     prompt: `(ax +3)(5x? — bx +4) = 20x? -9x2-2x +12
 The equation above is true for all x, where a and b are constants. What is the value of ab ?`,
     choices: [
@@ -2668,6 +2773,7 @@ x2, —Q, on the right-hand side.`,
     topic: 'advanced-math',
     difficulty: 'hard',
     standardIds: ['A-APR.6', 'A-SSE.2', 'A-SSE.3', 'N-RN.2'],
+    images: ['/questions/c3b116d7-1.jpg'],
     prompt: `Which of the following expressions is(are) a factor of 3? + 20a — 63?
 lL 2-9
 Wl. 3a — 7`,
@@ -2693,6 +2799,7 @@ Choice D is incorrect and may result from conceptual or calculation errors.`,
     topic: 'advanced-math',
     difficulty: 'hard',
     standardIds: ['A-CED.1', 'A-CED.2', 'A-CED.3', 'A-REI.1', 'A-REI.10', 'A-SSE.1', 'A-SSE.3', 'F-BF.1', 'F-IF.4', 'F-IF.7', 'F-IF.8', 'F-IF.9', 'F-LE.1', 'F-LE.2', 'F-LE.3', 'F-LE.5'],
+    images: ['/questions/b8f13a3a-1.jpg'],
     prompt: `Function f is defined by f(x) = —a® + b, where aand b are constants. In the xy-plane, the graph of y = f(x) — 12has ay-intercept at
 
 (0, —B). The product of a and bis 320. What is the value of a?`,
@@ -2713,6 +2820,7 @@ Dividing both sides of this equation by 6 yields a = 20.`,
     topic: 'advanced-math',
     difficulty: 'hard',
     standardIds: ['A-REI.1', 'A-REI.2'],
+    images: ['/questions/46308566-1.jpg'],
     prompt: `r? + gr = Ir —55
 In the given equation, g is an integer constant. The given equation has no real solutions. What is the largest possible value of g?`,
     correctAnswer: `16`,
@@ -2730,6 +2838,7 @@ that —12.83 < q < 16.83. Since q is an integer, the largest possible value of 
     topic: 'advanced-math',
     difficulty: 'hard',
     standardIds: ['A-APR.6', 'A-SSE.2', 'A-SSE.3', 'N-RN.2'],
+    images: ['/questions/38c90632-1.jpg'],
     prompt: `The expression oy is equivalent to 2 + east’ where p and ware constants. What is the value of w?`,
     correctAnswer: `27`,
     rationale: `The correct answer is 27. The given expression 2 + HT can be rewritten with the common denominator a(x + 51). To add the two terms of
@@ -2748,6 +2857,7 @@ equation, the x-coefficients must be equal and the constant terms must be equal.
     topic: 'advanced-math',
     difficulty: 'hard',
     standardIds: ['A-CED.1', 'A-CED.2', 'A-CED.3', 'A-REI.1', 'A-REI.10', 'A-SSE.1', 'A-SSE.3', 'F-BF.1', 'F-BF.3', 'F-IF.8', 'F-IF.9', 'F-LE.1', 'F-LE.2', 'F-LE.3', 'F-LE.5'],
+    images: ['/questions/9654add7-1.jpg'],
     prompt: `F(x) = —500x? +25,000x
 
 The revenue F(x), in dollars, that a company receives from sales of a product is given by the function f above, where x is the unit price, in
@@ -2780,6 +2890,7 @@ incorrect. The maximum revenue, in dollars, that the company can make is represe
     topic: 'advanced-math',
     difficulty: 'hard',
     standardIds: ['A-SSE.3', 'N-RN.2'],
+    images: ['/questions/34847f8a-1.jpg'],
     prompt: `2 + 3 xt+t
 
 x-2 x+5 9 (x-2)(x+5)
@@ -2816,6 +2927,7 @@ result from a calculation error.`,
     topic: 'advanced-math',
     difficulty: 'hard',
     standardIds: ['A-CED.1', 'A-CED.2', 'A-CED.3', 'A-REI.1', 'A-REI.10', 'A-SSE.1', 'A-SSE.3', 'F-BF.1', 'F-BF.3', 'F-IF.8', 'F-IF.9', 'F-LE.1', 'F-LE.2', 'F-LE.3', 'F-LE.5'],
+    images: ['/questions/263f9937-1.jpg'],
     prompt: `Growth of a Culture of Bacteria
 Day Number of bacteria per
 milliliter at end of day
@@ -2844,6 +2956,7 @@ any of these days.`,
     topic: 'advanced-math',
     difficulty: 'hard',
     standardIds: ['A-REI.1', 'A-REI.2'],
+    images: ['/questions/6ce95fc8-1.jpg'],
     prompt: `2x*-2=2x+3
 Which of the following is a solution to the equation above?`,
     choices: [
@@ -2878,6 +2991,7 @@ V 44 as 4,/ 11 instead of 2,/ 11.`,
     topic: 'advanced-math',
     difficulty: 'hard',
     standardIds: ['A-CED.1', 'A-CED.2', 'A-CED.3', 'A-REI.1', 'A-REI.10', 'A-SSE.1', 'A-SSE.3', 'F-BF.1', 'F-BF.3', 'F-IF.9', 'F-LE.1', 'F-LE.2', 'F-LE.3', 'F-LE.5'],
+    images: ['/questions/4dd4efcf-1.jpg'],
     prompt: `f(z) = ax? +4r+c¢
 In the given quadratic function, a and c are constants. The graph of y = f(z) in the xy-plane is a parabola that opens upward and has a vertex at
 the point (h, k), where hand kare constants. If k < Q and f(—9) = (3), which of the following must be true?
@@ -2911,6 +3025,7 @@ Choice C is incorrect and may result from conceptual or calculation errors.`,
     topic: 'advanced-math',
     difficulty: 'hard',
     standardIds: ['A-REI.1', 'A-REI.2'],
+    images: ['/questions/f5aa5040-1.jpg'],
     prompt: `In the xy-plane, a line with equation 2y = c for some constant c intersects a parabola at exactly one point. If the parabola has equation
 y = —2x? + Qa, what is the value of c?`,
     correctAnswer: `20.25,81/4`,
@@ -2928,6 +3043,7 @@ equation by 4 yields c= #. Note that 81/4 and 20.25 are examples of ways to ente
     topic: 'advanced-math',
     difficulty: 'hard',
     standardIds: ['A-SSE.3', 'N-RN.2'],
+    images: ['/questions/ea6d05bb-1.jpg'],
     prompt: `The expression (32 — 23)(19z + 6) is equivalent to the expression ax? + bx + c, where a, b, and c are constants. What is the value of b?`,
     correctAnswer: `-419`,
     rationale: `The correct answer is —419. It's given that the expression (3a — 23)(19x + 6) is equivalent to the expression ax? + ba + c, where a, b, and c
@@ -2941,6 +3057,7 @@ equivalent to ax? + ba + c, it follows that the value of bis —419.`,
     topic: 'advanced-math',
     difficulty: 'hard',
     standardIds: ['A-REI.1', 'A-REI.2'],
+    images: ['/questions/722de804-1.jpg'],
     prompt: `(a —47)? =1
 What is the sum of the solutions to the given equation?`,
     correctAnswer: `94`,
@@ -2954,6 +3071,7 @@ solutions to the given equation is 48 + 46, or 94.`,
     topic: 'advanced-math',
     difficulty: 'hard',
     standardIds: ['A-REI.1', 'A-REI.2'],
+    images: ['/questions/e833de9a-1.jpg'],
     prompt: `2 2
 a +y° = 36
 y=mrzt+ 4
@@ -2984,6 +3102,7 @@ Choice C is incorrect and may result from conceptual or calculation errors.`,
     topic: 'advanced-math',
     difficulty: 'hard',
     standardIds: ['A-APR.6', 'A-SSE.2', 'A-SSE.3', 'N-RN.2'],
+    images: ['/questions/d8789a4c-1.jpg'],
     prompt: `x°-¢
 
 x—b
@@ -3018,6 +3137,7 @@ X+Db.`,
     topic: 'advanced-math',
     difficulty: 'hard',
     standardIds: ['A-CED.1', 'A-CED.2', 'A-CED.3', 'A-REI.1', 'A-REI.10', 'A-SSE.1', 'A-SSE.3', 'F-BF.1', 'F-BF.3', 'F-IF.4', 'F-IF.7', 'F-IF.8', 'F-IF.9', 'F-LE.1', 'F-LE.2', 'F-LE.3', 'F-LE.5'],
+    images: ['/questions/58b4c6f3-1.jpg'],
     prompt: `The function h is defined by h (x) = a® + b, where a and bare positive constants. The graph of y = h (2) in the xy-plane passes through the
 points (0, 10) and (2, 13). What is the value of ab?`,
     choices: [
@@ -3044,6 +3164,7 @@ Choice D is incorrect and may result from conceptual or calculation errors.`,
     topic: 'advanced-math',
     difficulty: 'hard',
     standardIds: ['A-REI.1', 'A-REI.2'],
+    images: ['/questions/5da5c665-1.jpg'],
     prompt: `4x? —5¢2—5=0
 What is the greatest solution to the given equation?`,
     choices: [
@@ -3071,6 +3192,7 @@ Choice D is incorrect and may result from conceptual or calculation errors.`,
     topic: 'advanced-math',
     difficulty: 'hard',
     standardIds: ['A-CED.1', 'A-CED.2', 'A-CED.3', 'A-REI.1', 'A-REI.10', 'A-SSE.1', 'A-SSE.3', 'F-BF.1', 'F-BF.3', 'F-IF.9', 'F-LE.1', 'F-LE.2', 'F-LE.3', 'F-LE.5'],
+    images: ['/questions/a1e65979-1.jpg'],
     prompt: `The function f is a quadratic function. In the xy-plane, the graph of y = f (z) has a vertex at (1, 9) and passes through the points (2, 33) and
 
 (—1, 105). What is the value of f (—2) — f (0)?`,
@@ -3109,6 +3231,7 @@ Choice D is incorrect. This is the value of f(—2), not the value of f(—2) �
     topic: 'advanced-math',
     difficulty: 'hard',
     standardIds: ['A-APR.6', 'A-SSE.2', 'A-SSE.3', 'N-RN.2'],
+    images: ['/questions/00165291-1.jpg'],
     prompt: `The expression 6x4 + 31x? + 35 can be rewritten as (3x? +a) (2x? + b), where a and bare positive integers, or as (3x? +c) (2x? + d),
 where c and d are positive nonintegers. What is the value of a + c?`,
     correctAnswer: `15.5,31/2`,
@@ -3156,6 +3279,7 @@ or 15.5. Therefore, the value of a+ cis 15.5. Note that 15.5 and 31/2 are exampl
     topic: 'advanced-math',
     difficulty: 'hard',
     standardIds: ['A-REI.1', 'A-REI.2'],
+    images: ['/questions/7bd10ef3-1.jpg'],
     prompt: `2x*-4x =t
 In the equation above, t is a constant. If the equation has no real solutions, which of the following could be the value of t ?`,
     choices: [
@@ -3184,6 +3308,7 @@ of a quadratic equation in one variable.`,
     topic: 'advanced-math',
     difficulty: 'hard',
     standardIds: ['A-CED.3', 'A-REI.10', 'A-SSE.1', 'F-BF.3', 'F-IF.4', 'F-IF.7', 'F-IF.8', 'F-IF.9', 'F-LE.1', 'F-LE.2', 'F-LE.3', 'F-LE.5'],
+    images: ['/questions/de91a6fc-1.jpg'],
     prompt: `A certain bowl was sold online for prices varying between $7 and $13. The number of bowls sold can be modeled by a quadratic function based
 
 on the price, where 5 bowls were sold for $12 each and the maximum of 9 bowls were sold for $10 each. According to the model, what is the
@@ -3216,6 +3341,7 @@ Therefore, the model can be represented by the equation N (p) = —(p — 10)? +
     topic: 'advanced-math',
     difficulty: 'hard',
     standardIds: ['A-CED.1', 'A-CED.2', 'A-CED.3', 'A-REI.1', 'A-REI.10', 'A-SSE.1', 'A-SSE.3', 'F-BF.1', 'F-BF.3', 'F-IF.8', 'F-IF.9', 'F-LE.1', 'F-LE.2', 'F-LE.3', 'F-LE.5'],
+    images: ['/questions/8462b105-1.jpg'],
     prompt: `The function f gives the product of a number, x, and a number that is 91 more than x. Which equation defines f?`,
     choices: [
       `f(t) =2? +2491`,
@@ -3242,6 +3368,7 @@ Choice D is incorrect and may result from conceptual or calculation errors.`,
     topic: 'advanced-math',
     difficulty: 'hard',
     standardIds: ['A-CED.1', 'A-CED.2', 'A-REI.10', 'F-BF.3', 'F-IF.4', 'F-IF.7', 'F-IF.8', 'F-IF.9', 'F-LE.1', 'F-LE.2', 'F-LE.3', 'F-LE.5'],
+    images: ['/questions/ce579859-1.jpg'],
     prompt: `A model estimates that at the end of each year from 2015 to 2020, the number of squirrels in a population was 150% more than the number of
 squirrels in the population at the end of the previous year. The model estimates that at the end of 2016, there were 180 squirrels in the
 population. Which of the following equations represents this model, where n is the estimated number of squirrels in the population ¢ years after
@@ -3275,6 +3402,7 @@ Choice D is incorrect. This equation represents a model where the estimated numb
     topic: 'advanced-math',
     difficulty: 'hard',
     standardIds: ['A-SSE.3', 'N-RN.2'],
+    images: ['/questions/5355c0ef-1.jpg'],
     prompt: `0.362 + 0.632 + 1.17
 
 The given expression can be rewritten as a(4a:? + 7% + 13), where a is a constant. What is the value of a?`,
@@ -3292,6 +3420,7 @@ these equations for a yields the value of a. Dividing both sides of the equation
     topic: 'advanced-math',
     difficulty: 'hard',
     standardIds: ['A-APR.6', 'A-SSE.2', 'A-SSE.3', 'N-RN.2'],
+    images: ['/questions/c81b6c57-1.jpg'],
     prompt: `In the expression 3(2x? +pxt+ 8) —1 6x(p 7 4), pis a constant. This expression is equivalent to the expression 6x2 —155x +24. What
 is the value of p ?`,
     choices: [
@@ -3315,6 +3444,7 @@ expression would be equivalent to 6x2 — 233x + 24. Choice D is incorrect. If p
     topic: 'advanced-math',
     difficulty: 'hard',
     standardIds: ['A-CED.1', 'A-CED.2', 'A-CED.3', 'A-REI.1', 'A-REI.10', 'A-SSE.1', 'A-SSE.3', 'F-BF.1', 'F-BF.3', 'F-IF.9', 'F-LE.1', 'F-LE.2', 'F-LE.3', 'F-LE.5'],
+    images: ['/questions/d139cf4b-1.jpg'],
     prompt: `f(t) = 55t — 2t?
 The function f is defined by the given equation. The function gis defined by g(t) = f(t) + 3. Which expression represents the maximum value
 of g(t)?`,
@@ -3357,6 +3487,7 @@ Choice D is incorrect and may result from conceptual or calculation errors.`,
     topic: 'advanced-math',
     difficulty: 'hard',
     standardIds: ['A-REI.1', 'A-REI.2'],
+    images: ['/questions/66bce0c1-1.jpg'],
     prompt: `Vv 2x+6+4=x+3
 What is the solution set of the equation above?`,
     choices: [
@@ -3385,6 +3516,7 @@ the given equation. For instance, in choice D, when 0 is substituted for x into 
     topic: 'advanced-math',
     difficulty: 'hard',
     standardIds: ['A-CED.1', 'A-CED.2', 'A-CED.3', 'A-REI.1', 'A-REI.10', 'A-SSE.1', 'A-SSE.3', 'F-BF.1', 'F-BF.3', 'F-IF.1', 'F-IF.2', 'F-IF.4', 'F-IF.7', 'F-IF.8', 'F-IF.9', 'F-LE.1', 'F-LE.2', 'F-LE.3', 'F-LE.5'],
+    images: ['/questions/9afe2370-1.jpg'],
     prompt: `The population P of a certain city y years after the last census is modeled by the equation below, where ris a constant and P, is the population
 
 when y = 0.
@@ -3419,6 +3551,7 @@ information that the population is decreasing.`,
     topic: 'advanced-math',
     difficulty: 'hard',
     standardIds: ['A-REI.1', 'A-REI.2'],
+    images: ['/questions/3d12b1e0-1.jpg'],
     prompt: `—16x? — 8% +c=0
 In the given equation, cis a constant. The equation has exactly one solution. What is the value of c?`,
     correctAnswer: `-1`,
@@ -3486,6 +3619,7 @@ Choices A, B, and C are incorrect and may result from conceptual errors.`,
     topic: 'advanced-math',
     difficulty: 'hard',
     standardIds: ['A-CED.1', 'A-CED.2', 'A-CED.3', 'A-REI.1', 'A-REI.10', 'A-SSE.1', 'A-SSE.3', 'F-BF.1', 'F-BF.3', 'F-IF.1', 'F-IF.2', 'F-LE.2', 'F-LE.3', 'F-LE.5'],
+    images: ['/questions/5acbdc30-1.jpg'],
     prompt: `The function f is defined by f(x) = 56(0.19)”. For any positive integer n, the value of f(m) is p% less than the value of f(n — 1). Whatis the
 
 value of p?`,
@@ -3547,6 +3681,7 @@ computation or substitution errors.`,
     topic: 'advanced-math',
     difficulty: 'hard',
     standardIds: ['A-CED.1', 'A-CED.2', 'A-CED.3', 'A-REI.10', 'A-SSE.1', 'F-BF.3', 'F-IF.4', 'F-IF.7', 'F-IF.8', 'F-IF.9', 'F-LE.1', 'F-LE.2', 'F-LE.3', 'F-LE.5'],
+    images: ['/questions/c95686e9-1.jpg'],
     prompt: `h(t) =—16t? + b
 The function h estimates a ball's height, in feet, above a floor ¢ seconds after the ball is released, where bis a constant. The function estimates
 that the ball is 19.36 feet above the floor when it is released at t = 0. How many seconds after being released does the function estimate the
@@ -3608,6 +3743,7 @@ Choices A, B, and C are incorrect and may result from various misconceptions or 
     topic: 'advanced-math',
     difficulty: 'hard',
     standardIds: ['A-CED.1', 'A-CED.2', 'A-CED.3', 'A-REI.1', 'A-REI.10', 'A-SSE.1', 'A-SSE.3', 'F-BF.1', 'F-BF.3', 'F-IF.8', 'F-IF.9', 'F-LE.1', 'F-LE.2', 'F-LE.3', 'F-LE.5'],
+    images: ['/questions/7bf77c19-1.jpg'],
     prompt: `The functions p and r are defined by the equations shown, where a and b are integer constants such that a < band b< 0. If y= p(x) andy
 = r (2) are graphed in the xy-plane, which of the following equations displays, as a constant or coefficient, the y-coordinate of the y-intercept of
 the graph of the corresponding function?
@@ -3640,6 +3776,7 @@ Choice C is incorrect and may result from conceptual or calculation errors.`,
     topic: 'advanced-math',
     difficulty: 'hard',
     standardIds: ['A-REI.1', 'A-REI.2'],
+    images: ['/questions/7dbd46d9-1.jpg'],
     prompt: `8&+y=—11
 2a? = y+341
 The graphs of the equations in the given system of equations intersect at the point (z, y) in the xyplane. What is a possible value of a?`,
@@ -3668,6 +3805,7 @@ Choice D is incorrect and may result from conceptual or calculation errors.`,
     topic: 'advanced-math',
     difficulty: 'hard',
     standardIds: ['A-CED.1', 'A-CED.2', 'A-CED.3', 'A-REI.1', 'A-REI.10', 'A-SSE.1', 'A-SSE.3', 'F-BF.1', 'F-BF.3', 'F-IF.8', 'F-IF.9', 'F-LE.1', 'F-LE.2', 'F-LE.3', 'F-LE.5'],
+    images: ['/questions/bba18ecb-1.jpg'],
     prompt: `When the quadratic function f is graphed in the xy-plane, where y = f(z), its vertex is (—3, 6). One of the x-intercepts of this graph is
 
 (- i, 0). What is the other x-intercept of the graph?`,
@@ -3702,6 +3840,7 @@ Choice D is incorrect and may result from conceptual or calculation errors.`,
     topic: 'advanced-math',
     difficulty: 'hard',
     standardIds: ['A-CED.1', 'A-CED.2', 'A-CED.3', 'A-REI.1', 'A-REI.10', 'A-SSE.1', 'A-SSE.3', 'F-BF.1', 'F-BF.3', 'F-IF.1', 'F-IF.2', 'F-IF.4', 'F-IF.7', 'F-IF.8', 'F-IF.9', 'F-LE.1', 'F-LE.2', 'F-LE.3', 'F-LE.5'],
+    images: ['/questions/668f1863-1.jpg'],
     prompt: `Function f is a quadratic function where f(—20) = 0 and f(—4) = 0. The graph of y = f() in the xy-plane has a vertex at (r, —64). What is
 the value of r?`,
     correctAnswer: `-12`,
@@ -3716,6 +3855,7 @@ aA) or —12. It's given that the graph of y = f(a) in the xy-plane has a vertex
     topic: 'advanced-math',
     difficulty: 'hard',
     standardIds: ['A-CED.1', 'A-CED.2', 'A-CED.3', 'A-REI.1', 'A-REI.10', 'A-SSE.1', 'A-SSE.3', 'F-BF.1', 'F-BF.3', 'F-IF.8', 'F-IF.9', 'F-LE.1', 'F-LE.2', 'F-LE.3', 'F-LE.5'],
+    images: ['/questions/70753f99-1.jpg'],
     prompt: `The function f is defined by Fix) = (x + 3) + 1) . The graph of f in the xy-plane is a parabola. Which of the following intervals contains the
 
 x-coordinate of the vertex of the graph of f ?`,
@@ -3744,6 +3884,7 @@ x-intercepts.`,
     topic: 'advanced-math',
     difficulty: 'hard',
     standardIds: ['A-CED.1', 'A-CED.2', 'A-CED.3', 'A-REI.1', 'A-REI.10', 'A-SSE.1', 'A-SSE.3', 'F-BF.1', 'F-BF.3', 'F-IF.9', 'F-LE.1', 'F-LE.2', 'F-LE.3', 'F-LE.5'],
+    images: ['/questions/58dcc59f-1.jpg'],
     prompt: `A landscaper is designing a rectangular garden. The length of the garden is to be 5 feet longer than the width. If the area of the garden will be
 104 square feet, what will be the length, in feet, of the garden?`,
     correctAnswer: `13`,
@@ -3759,6 +3900,7 @@ means the length of the garden must be 8 + 5 = 13 feet.`,
     topic: 'advanced-math',
     difficulty: 'hard',
     standardIds: ['A-REI.1', 'A-REI.2'],
+    images: ['/questions/30281058-1.jpg'],
     prompt: `In the xy-plane, the graph of y = x? —Q intersects line p at a a) and (5,b), where a and b are constants. What is the slope of line p ?`,
     choices: [
       `6`,
@@ -3783,6 +3925,7 @@ Choices B, C, and D are incorrect and may result from conceptual or calculation 
     topic: 'advanced-math',
     difficulty: 'hard',
     standardIds: ['A-CED.1', 'A-CED.2', 'A-CED.3', 'A-REI.1', 'A-REI.10', 'A-SSE.1', 'A-SSE.3', 'F-BF.1', 'F-BF.3', 'F-IF.1', 'F-IF.2', 'F-LE.2', 'F-LE.3'],
+    images: ['/questions/84dd43f8-1.jpg'],
     prompt: `For the function f, f(0) = 86, and for each increase in x by 1, the value of f(x) decreases by 80%. What is the value of f(2)?`,
     correctAnswer: `3.44,86/25`,
     rationale: `The correct answer is 3.44. It's given that f(0) = 86 and that for each increase in x by 1, the value of f(x) decreases by 80%. Because the
@@ -3803,6 +3946,7 @@ f (2) is 3.44. Either 3.44 or 86/25 may be entered as the correct answer.`,
     topic: 'advanced-math',
     difficulty: 'hard',
     standardIds: ['A-REI.1', 'A-REI.2'],
+    images: ['/questions/5910bfff-1.jpg'],
     prompt: `D=T-—(100-H)
 25
 The formula above can be used to approximate the dew point D, in degrees Fahrenheit, given the temperature T, in degrees Fahrenheit, and the
@@ -3837,6 +3981,7 @@ Choices B, C, and D are incorrect and may result from errors made when rewriting
     topic: 'advanced-math',
     difficulty: 'hard',
     standardIds: ['A-SSE.3', 'N-RN.2'],
+    images: ['/questions/ad038c19-1.jpg'],
     prompt: `b 2
 Which of the following is equivalent to (< + 3) ?`,
     choices: [
@@ -3866,6 +4011,7 @@ Choices A, B, and C are incorrect and may result from errors using the distribut
     topic: 'advanced-math',
     difficulty: 'hard',
     standardIds: ['A-CED.1', 'A-CED.2', 'A-REI.10', 'F-BF.3', 'F-IF.4', 'F-IF.7', 'F-IF.8', 'F-IF.9', 'F-LE.1', 'F-LE.2', 'F-LE.3', 'F-LE.5'],
+    images: ['/questions/9833d0e3-1.jpg'],
     prompt: `According to a model, the estimated volume of a certain tree in a forest increases by 13.9% for every increase of 100 centimeters in the tree's
 
 height. The equation y = abi00 represents this model, where y represents the estimated volume, in cubic centimeters, of this tree in the forest, x
@@ -3902,6 +4048,7 @@ Choice D is incorrect. This is the given percent increase, not the value of b.`,
     topic: 'advanced-math',
     difficulty: 'hard',
     standardIds: ['A-REI.1', 'A-REI.2'],
+    images: ['/questions/1697ffcf-1.jpg'],
     prompt: `In the xy-plane, the graph of y = 3x? — 14x intersects the graph of Y =X at the points (0, 0) and (a, a). What is the value of a ?`,
     correctAnswer: `5`,
     rationale: `The correct answer is 5. The intersection points of the graphs of y = 3x? — 14x and Y =X can be found by solving the system consisting of
@@ -3915,6 +4062,7 @@ possible values for x are 0 and 5. Since y = x, the two intersection points are 
     topic: 'advanced-math',
     difficulty: 'hard',
     standardIds: ['A-APR.6', 'A-SSE.2', 'A-SSE.3', 'N-RN.2'],
+    images: ['/questions/42f8e4b4-1.jpg'],
     prompt: `One of the factors of 273 + 42x? + 2082 is x + b, where 0 is a positive constant. What is the smallest possible value of b?`,
     correctAnswer: `8`,
     rationale: `The correct answer is 8. Since each term of the given expression, 21° + 42x? + 208z, has a factor of 22, the expression can be rewritten as
@@ -3929,6 +4077,7 @@ constant. Therefore, the possible values of b are 8 and 13. Thus, the smallest p
     topic: 'advanced-math',
     difficulty: 'hard',
     standardIds: ['A-CED.3', 'A-REI.1', 'A-REI.10', 'A-SSE.1', 'A-SSE.3', 'F-BF.1', 'F-IF.4', 'F-IF.7', 'F-IF.8', 'F-IF.9', 'F-LE.1', 'F-LE.2', 'F-LE.3', 'F-LE.5'],
+    images: ['/questions/1178f2df-1.jpg'],
     prompt: `| 21 | 8 |
 | 23 | 8 |
 | 25 | —8 |
@@ -3957,6 +4106,7 @@ graph of y = f(z) in the xy-plane is (0, —2,112). Thus, the y-coordinate of th
     topic: 'advanced-math',
     difficulty: 'hard',
     standardIds: ['A-CED.1', 'A-CED.2', 'A-CED.3', 'A-REI.1', 'A-REI.10', 'A-SSE.1', 'A-SSE.3', 'F-BF.1', 'F-BF.3', 'F-IF.8', 'F-IF.9', 'F-LE.2', 'F-LE.3', 'F-LE.5'],
+    images: ['/questions/84e8cc72-1.jpg'],
     prompt: `A quadratic function models the height, in feet, of an object above the ground in terms of the time, in seconds, after the object is launched off an
 
 elevated surface. The model indicates the object has an initial height of 10 feet above the ground and reaches its maximum height of 1,034 feet
@@ -4005,6 +4155,7 @@ Choice D is incorrect and may result from conceptual or calculation errors.`,
     topic: 'advanced-math',
     difficulty: 'hard',
     standardIds: ['A-SSE.3', 'N-RN.2'],
+    images: ['/questions/89fc23af-1.jpg'],
     prompt: `x?-2x-5
 Which of the following expressions is equivalent to —y.3 ?
 x-`,
@@ -4039,6 +4190,7 @@ two polynomials or making use of structure.`,
     topic: 'advanced-math',
     difficulty: 'hard',
     standardIds: ['A-REI.1', 'A-REI.2'],
+    images: ['/questions/9a1f1941-1.jpg'],
     prompt: `|4x — 3] = —9
 How many solutions does the given equation have?`,
     choices: [
@@ -4061,6 +4213,7 @@ Choice D is incorrect and may result from conceptual or calculation errors.`,
     topic: 'advanced-math',
     difficulty: 'hard',
     standardIds: ['A-APR.6', 'A-SSE.2', 'A-SSE.3', 'N-RN.2'],
+    images: ['/questions/d9137a84-1.jpg'],
     prompt: `Which expression represents the product of (1~®y3z°) and (24z5 + y82-7)?`,
     choices: [
       `g-2z10 4 yllz-2`,
@@ -4082,6 +4235,7 @@ Choice C is incorrect and may result from conceptual or calculation errors.`,
     topic: 'advanced-math',
     difficulty: 'hard',
     standardIds: ['A-REI.1', 'A-REI.2'],
+    images: ['/questions/2c5c22d0-1.jpg'],
     prompt: `y=x?+3x-7
 y—5x+8=0
 How many solutions are there to the system of equations above?`,
@@ -4111,6 +4265,7 @@ of the system.`,
     topic: 'advanced-math',
     difficulty: 'hard',
     standardIds: ['A-CED.1', 'A-CED.2', 'A-CED.3', 'A-REI.1', 'A-REI.10', 'A-SSE.1', 'A-SSE.3', 'F-BF.1', 'F-BF.3', 'F-IF.9', 'F-LE.1', 'F-LE.2', 'F-LE.3', 'F-LE.5'],
+    images: ['/questions/6d9e01a2-1.jpg'],
     prompt: `f(x) = 4x? — 50x + 126
 
 The given equation defines the function f. For what value of x does f(z) reach its minimum?`,
@@ -4131,6 +4286,7 @@ f(x) reaches its minimum is %. Note that 25/4 and 6.25 are examples of ways to e
     topic: 'advanced-math',
     difficulty: 'hard',
     standardIds: ['A-CED.1', 'A-CED.2', 'A-CED.3', 'A-REI.1', 'A-REI.10', 'A-SSE.1', 'A-SSE.3', 'F-BF.1', 'F-BF.3', 'F-IF.8', 'F-IF.9', 'F-LE.1', 'F-LE.2', 'F-LE.3', 'F-LE.5'],
+    images: ['/questions/9f2ecade-1.jpg'],
     prompt: `h(x) =x? + ax*+bx +c
 The function h is defined above, where a, b, and c are integer constants. If the zeros of the function are —5, 6, and 7, what is the value of c ?`,
     correctAnswer: `210`,
@@ -4143,6 +4299,7 @@ Expanding the function yields h(x) _ x? _ 8x? —23x +210. Thus, a= —8,b = —
     topic: 'advanced-math',
     difficulty: 'hard',
     standardIds: ['A-REI.1', 'A-REI.2'],
+    images: ['/questions/6011a3f8-1.jpg'],
     prompt: `642? + br + 25 =0
 In the given equation, b is a constant. For which of the following values of 6 will the equation have more than one real solution?`,
     choices: [
@@ -4168,6 +4325,7 @@ Choice D is incorrect and may result from conceptual or calculation errors.`,
     topic: 'advanced-math',
     difficulty: 'hard',
     standardIds: ['A-SSE.3', 'N-RN.2'],
+    images: ['/questions/e117d3b8-1.jpg'],
     prompt: `If a and c are positive numbers, which of the following is equivalent to (a + ce? -J Q+c?`,
     choices: [
       `a+cC`,
@@ -4188,6 +4346,7 @@ c)? as a + c2. Choice D is incorrect and may be the result of incorrectly applyi
     topic: 'advanced-math',
     difficulty: 'hard',
     standardIds: ['A-REI.1', 'A-REI.2'],
+    images: ['/questions/30596346-1.jpg'],
     prompt: `+(x —k) (16-2?) =0
 In the given equation, k is a positive constant. The sum of the solutions to the equation is 59. What is the value of k?`,
     correctAnswer: `59`,
@@ -4203,6 +4362,7 @@ solutions to the equation is 59. Thus, k + 4+ (—4) = 59, ork = 59.`,
     topic: 'advanced-math',
     difficulty: 'hard',
     standardIds: ['A-CED.1', 'A-CED.2', 'A-CED.3', 'A-REI.1', 'A-REI.10', 'A-SSE.1', 'A-SSE.3', 'F-BF.1', 'F-BF.3', 'F-IF.8', 'F-IF.9', 'F-LE.1', 'F-LE.2', 'F-LE.3', 'F-LE.5'],
+    images: ['/questions/1fe10d97-1.jpg'],
     prompt: `p(t) = 90,000(1.06)*
 
 The given function p models the population of Lowell t years after a census. Which of the following functions best models the population of
@@ -4237,6 +4397,7 @@ Choice C is incorrect and may result from conceptual or calculation errors.`,
     topic: 'advanced-math',
     difficulty: 'hard',
     standardIds: ['A-APR.6', 'A-SSE.2', 'A-SSE.3', 'N-RN.2'],
+    images: ['/questions/2289b199-1.jpg'],
     prompt: `an? (Vp)
 For all positive values of n and p, the given expression is equivalent to which of the following?
 14 5
@@ -4273,6 +4434,7 @@ Choice D is incorrect and may result from conceptual or calculation errors.`,
     topic: 'advanced-math',
     difficulty: 'hard',
     standardIds: ['A-CED.1', 'A-CED.2', 'A-CED.3', 'A-REI.1', 'A-REI.10', 'A-SSE.1', 'A-SSE.3', 'F-BF.1', 'F-BF.3', 'F-IF.8', 'F-IF.9', 'F-LE.1', 'F-LE.2', 'F-LE.3', 'F-LE.5'],
+    images: ['/questions/7eed640d-1.jpg'],
     prompt: `h(x) = —16x?+100x +10
 The quadratic function above models the height above the ground h, in feet, of a projectile x seconds after it had been launched vertically. If
 y= h(x) is graphed in the xy-plane, which of the following represents the real-life meaning of the positive x-intercept of the graph?`,
@@ -4297,6 +4459,7 @@ x-value of the vertex of the graph of the function as an x-intercept.`,
     topic: 'advanced-math',
     difficulty: 'hard',
     standardIds: ['A-CED.1', 'A-CED.2', 'A-CED.3', 'A-REI.1', 'A-REI.10', 'A-SSE.1', 'A-SSE.3', 'F-BF.1', 'F-BF.3', 'F-IF.1', 'F-IF.2', 'F-IF.4', 'F-IF.7', 'F-IF.8', 'F-IF.9', 'F-LE.1', 'F-LE.2', 'F-LE.3', 'F-LE.5'],
+    images: ['/questions/f25a34aa-1.jpg'],
     prompt: `The area of a triangle is equal to x? square centimeters. The length of the base of the triangle is 2x -++ 22 centimeters, and the height of the
 
 triangle is x — 10 centimeters. What is the value of x?`,
@@ -4319,6 +4482,7 @@ value of x is 110.`,
     topic: 'advanced-math',
     difficulty: 'hard',
     standardIds: ['A-CED.1', 'A-CED.2', 'A-CED.3', 'A-REI.1', 'A-REI.10', 'F-BF.3', 'F-IF.4', 'F-IF.7', 'F-IF.8', 'F-IF.9', 'F-LE.1', 'F-LE.2', 'F-LE.3', 'F-LE.5'],
+    images: ['/questions/a58232b7-1.jpg'],
     prompt: `The functions g and h are defined by the given equations, where x > 0. Which of the following equations displays, as a constant or coefficient,
 
 the minimum value of the function it defines, where x > 0?
@@ -4358,6 +4522,7 @@ Choice C is incorrect and may result from conceptual or calculation errors.`,
     topic: 'advanced-math',
     difficulty: 'hard',
     standardIds: ['A-CED.1', 'A-CED.2', 'A-CED.3', 'A-REI.10', 'A-SSE.3', 'F-BF.1', 'F-BF.3', 'F-IF.8', 'F-IF.9', 'F-LE.1', 'F-LE.2', 'F-LE.3', 'F-LE.5'],
+    images: ['/questions/a7711fe8-1.jpg'],
     prompt: `What is the minimum value of the function f defined by f(x) = (x _ 2)? —4?`,
     choices: [
       `—4`,
@@ -4423,6 +4588,7 @@ in p(c) < 10.`,
     topic: 'advanced-math',
     difficulty: 'hard',
     standardIds: ['A-CED.1', 'A-CED.2', 'A-CED.3', 'A-REI.1', 'A-REI.10', 'A-SSE.1', 'A-SSE.3', 'F-BF.1', 'F-BF.3', 'F-IF.9', 'F-LE.1', 'F-LE.2', 'F-LE.3', 'F-LE.5'],
+    images: ['/questions/0de8359f-1.jpg'],
     prompt: `r (t) = 63t — 2¢?
 The function r is defined by the given equation. The function s is defined by s (t) = r (t) + 1. Which expression represents the maximum value
 of s(t)?`,
@@ -4455,6 +4621,7 @@ Choice D is incorrect and may result from conceptual or calculation errors.`,
     topic: 'advanced-math',
     difficulty: 'hard',
     standardIds: ['A-REI.1', 'A-REI.2'],
+    images: ['/questions/58b109d4-1.jpg'],
     prompt: `w+ytT=7
 20z + 100—y=0
 The solution to the given system of equations is (x, y). What is the value of x?`,
@@ -4471,6 +4638,7 @@ both sides of this equation yields x + 10 = 0. Subtracting 10 from both sides of
     topic: 'algebra',
     difficulty: 'hard',
     standardIds: ['A-REI.1', 'A-SSE.1', 'A-SSE.2'],
+    images: ['/questions/ac472881-1.jpg'],
     prompt: `12¢+28
 w2e28 _ 9 = r(n 8)
 In the given equation, s and r are constants, and s > 0. If the equation has infinitely many solutions, what is the value of s?`,
@@ -4489,6 +4657,7 @@ sides of this equation by 13 yields 403 = s. Therefore, if the equation has infi
     topic: 'algebra',
     difficulty: 'hard',
     standardIds: ['A-CED.3', 'A-REI.10', 'A-SSE.1', 'A-SSE.2', 'F-IF.6', 'G-GPE.5'],
+    images: ['/questions/3008cfc3-1.jpg'],
     prompt: `The table gives the coordinates of two points on a line in the xy-plane. The y-intercept of the line is (k — 5, b), where k and b are constants. What
 is the value of b?`,
     correctAnswer: `33`,
@@ -4507,6 +4676,7 @@ of bis 33.`,
     topic: 'algebra',
     difficulty: 'hard',
     standardIds: ['A-REI.6', 'A-SSE.1'],
+    images: ['/questions/9b7a1b67-1.jpg'],
     prompt: `Jy
 O x
 “12-10 | -8 |-A\\,-4 | -2 |
@@ -4542,6 +4712,7 @@ Therefore, 288 is a possible value of t.`,
     topic: 'algebra',
     difficulty: 'hard',
     standardIds: ['A-REI.6', 'A-SSE.1'],
+    images: ['/questions/ff501705-1.jpg'],
     prompt: `3 1,,_ 2 3
 
 g¥— 4t= 37 OY
@@ -4569,6 +4740,7 @@ proportion, -+ = — by —18 yields 6 = p. Therefore, if the system has no solu
     topic: 'algebra',
     difficulty: 'hard',
     standardIds: ['A-REI.1', 'A-SSE.1'],
+    images: ['/questions/2937ef4f-1.jpg'],
     prompt: `Hector used a tool called an auger to remove corn from a storage bin at a constant rate. The bin contained 24,000 bushels of corn when Hector
 began to use the auger. After 5 hours of using the auger, 19,350 bushels of corn remained in the bin. If the auger continues to remove corn at this
 rate, what is the total number of hours Hector will have been using the auger when 12,840 bushels of corn remain in the bin?`,
@@ -4597,6 +4769,7 @@ incorrect. Eight hours after Hector began using the auger, 24,000 — 8(930) = 1
     topic: 'algebra',
     difficulty: 'hard',
     standardIds: ['A-CED.3', 'A-REI.10', 'A-SSE.1', 'A-SSE.2', 'F-IF.6', 'G-GPE.5'],
+    images: ['/questions/9bbce683-1.jpg'],
     prompt: `For line h, the table shows three values of x and their corresponding values of y. Line k is the result of translating line h down 5 units in the xy-
 plane. What is the x-intercept of line k?`,
     choices: [
@@ -4623,6 +4796,7 @@ Choice C is incorrect and may result from conceptual or calculation errors.`,
     topic: 'algebra',
     difficulty: 'hard',
     standardIds: ['A-SSE.2', 'F-BF.1', 'F-BF.3', 'F-IF.5', 'F-IF.7', 'F-IF.9', 'F-LE.1', 'F-LE.2', 'F-LE.5'],
+    images: ['/questions/2b15d65f-1.jpg'],
     prompt: `An economist modeled the demand Q for a certain product as a linear function of the selling price P. The demand was 20,000 units when the
 
 selling price was $40 per unit, and the demand was 15,000 units when the selling price was $60 per unit. Based on the model, what is the
@@ -4663,6 +4837,7 @@ Choices B, C, and D are incorrect and may result from calculation or conceptual 
     topic: 'algebra',
     difficulty: 'hard',
     standardIds: ['A-SSE.2', 'F-BF.1', 'F-BF.3', 'F-IF.5', 'F-IF.7', 'F-IF.9', 'F-LE.1', 'F-LE.2', 'F-LE.5'],
+    images: ['/questions/be9cb6a2-1.jpg'],
     prompt: `The cost of renting a backhoe for up to 10 days is $270 for the first day and $135 for each additional day. Which of the following equations
 
 gives the cost y, in dollars, of renting the backhoe for x days, where z is a positive integer and x < 10?`,
@@ -4693,6 +4868,7 @@ Choice C is incorrect and may result from conceptual or calculation errors.`,
     topic: 'algebra',
     difficulty: 'hard',
     standardIds: ['A-CED.3', 'A-REI.10', 'A-SSE.1', 'A-SSE.2', 'F-IF.6', 'G-GPE.5'],
+    images: ['/questions/db422e7f-1.jpg'],
     prompt: `Line p is defined by 4y + 8x = 6. Line r is perpendicular to line p in the xy-plane. What is the slope of line r?`,
     correctAnswer: `5,1/2`,
     rationale: `The correct answer is + For an equation in slope-intercept form y = ma + b, m represents the slope of the line in the xy-plane defined by this
@@ -4707,6 +4883,7 @@ of ways to enter a correct answer.`,
     topic: 'algebra',
     difficulty: 'hard',
     standardIds: ['A-CED.3', 'A-SSE.1'],
+    images: ['/questions/45cfb9de-1.jpg'],
     prompt: `Adam's school is a 20-minute walk or a 5-minute bus ride away from his house. The bus runs once every 30 minutes, and the number of minutes,
 w, that Adam waits for the bus varies between 0 and 30. Which of the following inequalities gives the values of w for which it would be faster for
 Adam to walk to school?`,
@@ -4731,6 +4908,7 @@ less.`,
     topic: 'algebra',
     difficulty: 'hard',
     standardIds: ['A-SSE.2', 'F-BF.1', 'F-BF.3', 'F-IF.5', 'F-IF.7', 'F-IF.9', 'F-LE.1', 'F-LE.2', 'F-LE.5'],
+    images: ['/questions/d4572f55-1.jpg'],
     prompt: `t+ 23
 0 [e+46
 For a linear relationship between z and y, the table gives three values of x and their corresponding values of y, where ¢ is a constant. Which
@@ -4761,6 +4939,7 @@ Choice C is incorrect and may result from conceptual or calculation errors.`,
     topic: 'algebra',
     difficulty: 'hard',
     standardIds: ['A-REI.1', 'A-SSE.1', 'A-SSE.2'],
+    images: ['/questions/f14484a5-1.jpg'],
     prompt: `A manufacturing plant makes 10-inch, 9-inch, and 7-inch frying pans. During a certain day, the number of 10-inch frying pans that the
 manufacturing plant makes is 4 times the number n of 9-inch frying pans it makes, and the number of 7-inch frying pans it makes is 10. During
 this day, the manufacturing plant makes 100 frying pans total. Which equation represents this situation?`,
@@ -4786,6 +4965,7 @@ Choice C is incorrect and may result from conceptual or calculation errors.`,
     topic: 'algebra',
     difficulty: 'hard',
     standardIds: ['A-CED.3', 'A-REI.10', 'A-SSE.1', 'A-SSE.2', 'F-IF.6', 'G-GPE.5'],
+    images: ['/questions/107d0c62-1.jpg'],
     prompt: `0.102 + 0.20y = 0.17 (x + y)
 The equation gives a volume 2, in gallons, of a 10% solution that could be mixed with a volume y, in gallons, of a 20% solution to produce a
 17% solution. According to this equation, what volume, in gallons, of the 20% solution could be mixed with 90.0 gallons of the 10% solution to
@@ -4804,6 +4984,7 @@ follows that 2 = 90.0. Substituting 90.0 for x in the given equation yields 0.10
     topic: 'algebra',
     difficulty: 'hard',
     standardIds: ['A-REI.1', 'A-SSE.1', 'A-SSE.2'],
+    images: ['/questions/55ea0659-1.jpg'],
     prompt: `xa(r—9)+4=19% + 27
 In the given equation, ris a positive integer. If the given equation has exactly one solution, what CANNOT be the value of r?`,
     choices: [
@@ -4827,6 +5008,7 @@ Choice C is incorrect and may result from conceptual or calculation errors.`,
     topic: 'algebra',
     difficulty: 'hard',
     standardIds: ['A-REI.6', 'A-SSE.1'],
+    images: ['/questions/59813abf-1.jpg'],
     prompt: `38(a — n) = 38y+ 38n
 One of the equations in a system of two linear equations is given, where n is a positive constant. The system has no solution. Which equation
 could be the second equation in this system?`,
@@ -4858,6 +5040,7 @@ Choice C is incorrect. The system consisting of this equation and the given equa
     topic: 'algebra',
     difficulty: 'hard',
     standardIds: ['A-REI.1', 'A-SSE.1', 'A-SSE.2'],
+    images: ['/questions/b7e6394d-1.jpg'],
     prompt: `Alan drives an average of 100 miles each week. His car can travel an average of 25 miles per gallon of gasoline. Alan would like to reduce his
 weekly expenditure on gasoline by $5. Assuming gasoline costs $4 per gallon, which equation can Alan use to determine how many fewer
 average miles, m, he should drive each week?`,
@@ -4902,6 +5085,7 @@ reduce his weekly expenditure by $5.`,
     topic: 'algebra',
     difficulty: 'hard',
     standardIds: ['A-CED.3', 'A-SSE.1'],
+    images: ['/questions/ee2f611f-1.jpg'],
     prompt: `A local transit company sells a monthly pass for $95 that allows an unlimited number of trips of any length. Tickets for individual trips cost
 $1.50, $2.50, or $3.50, depending on the length of the trip. What is the minimum number of trips per month for which a monthly pass could cost
 less than purchasing individual tickets for trips?`,
@@ -4984,6 +5168,7 @@ lines represented by these equations are parallel. Thus, if the system has no so
     topic: 'algebra',
     difficulty: 'hard',
     standardIds: ['A-SSE.2', 'F-BF.1', 'F-BF.3', 'F-IF.5', 'F-IF.7', 'F-IF.9', 'F-LE.1', 'F-LE.2', 'F-LE.5'],
+    images: ['/questions/b3abf40f-1.jpg'],
     prompt: `F (x) = 2(a — 273.15) + 32
 The function F' gives the temperature, in degrees Fahrenheit, that corresponds to a temperature of x kelvins. If a temperature increased by 9.10
 kelvins, by how much did the temperature increase, in degrees Fahrenheit?`,
@@ -5008,6 +5193,7 @@ Choice D is incorrect and may result from conceptual or calculation errors.`,
     topic: 'algebra',
     difficulty: 'hard',
     standardIds: ['A-REI.1', 'A-SSE.1', 'A-SSE.2'],
+    images: ['/questions/e6cb2402-1.jpg'],
     prompt: `— A8
 3(ka + 13) = Sa +36
 
@@ -5025,6 +5211,7 @@ enter a correct answer.`,
     topic: 'algebra',
     difficulty: 'hard',
     standardIds: ['A-SSE.2', 'F-BF.1', 'F-BF.3', 'F-IF.5', 'F-IF.7', 'F-IF.9', 'F-LE.1', 'F-LE.2', 'F-LE.5'],
+    images: ['/questions/1a2a0f59-1.jpg'],
     prompt: `A yoga studio is offering a deal where the first session is free, the second session is half off the regular price, and the remaining sessions are at
 
 the regular price. If the regular price of a session is $25.40, which function f gives the total cost, in dollars, of purchasing x sessions using this
@@ -5061,6 +5248,7 @@ Choice D is incorrect and may result from conceptual or calculation errors.`,
     topic: 'algebra',
     difficulty: 'hard',
     standardIds: ['A-SSE.2', 'F-BF.1', 'F-BF.3', 'F-IF.5', 'F-IF.7', 'F-IF.9', 'F-LE.1', 'F-LE.2', 'F-LE.5'],
+    images: ['/questions/114ae8a9-1.jpg'],
     prompt: `Atrain traveled 173 miles in the first 3 hours of a trip and traveled at an average speed of 53 miles per hour for the remainder of the trip. Which
 
 equation gives the total number of miles, y, the train traveled if the trip was x hours long and x > 3?`,
@@ -5093,6 +5281,7 @@ Choice D is incorrect and may result from conceptual or calculation errors.`,
     topic: 'algebra',
     difficulty: 'hard',
     standardIds: ['A-REI.6', 'A-SSE.1'],
+    images: ['/questions/8383771a-1.jpg'],
     prompt: `aty= 20
 One of the two equations in a system of linear equations is given. The system has exactly one solution. Which equation could be the second
 equation in the system?`,
@@ -5124,6 +5313,7 @@ system has no solution rather than exactly one solution.`,
     topic: 'algebra',
     difficulty: 'hard',
     standardIds: ['A-SSE.2', 'F-BF.1', 'F-BF.3', 'F-IF.1', 'F-IF.2', 'F-IF.4', 'F-IF.5', 'F-IF.7', 'F-IF.9', 'F-LE.1', 'F-LE.2', 'F-LE.5'],
+    images: ['/questions/b988eeec-1.jpg'],
     prompt: `The functions f and gare defined as f(x) = 4+” —Q9and g(x) = 22 + 21. If the function h is defined as h(x) = f(a) + g(a), whatis the
 x-coordinate of the x-intercept of the graph of y = h(x) in the xy-plane?`,
     correctAnswer: `-12`,
@@ -5140,6 +5330,7 @@ plane is —12.`,
     topic: 'algebra',
     difficulty: 'hard',
     standardIds: ['A-REI.6', 'A-SSE.1'],
+    images: ['/questions/70feb725-1.jpg'],
     prompt: `During a month, Morgan ran r miles at 5 miles per hour and biked b miles at 10 miles per hour. She ran and biked a total of 200 miles that month,
 and she biked for twice as many hours as she ran. What is the total number of miles that Morgan biked during the month?`,
     choices: [
@@ -5170,6 +5361,7 @@ biked for 12 hours and ran for 16 hours.`,
     topic: 'algebra',
     difficulty: 'hard',
     standardIds: ['A-SSE.2', 'F-BF.1', 'F-BF.3', 'F-IF.5', 'F-IF.7', 'F-IF.9', 'F-LE.1', 'F-LE.2', 'F-LE.5'],
+    images: ['/questions/590d662d-1.jpg'],
     prompt: `While walking on a trail, Mary stopped to read a trail sign. The graph shows the total distance y, in meters, Mary had walked on the trail x
 minutes after leaving the trail sign.
 y
@@ -5207,6 +5399,7 @@ or 500. Therefore, the distance, in meters, Mary walked in the 10 minutes after 
     topic: 'algebra',
     difficulty: 'hard',
     standardIds: ['A-CED.3', 'A-SSE.1'],
+    images: ['/questions/1a621af4-1.jpg'],
     prompt: `Anumber z is at most 2 less than 3 times the value of y. If the value of y is —4, what is the greatest possible value of x?`,
     correctAnswer: `-14`,
     rationale: `The correct answer is —14. It's given that a number x is at most 2 less than 3 times the value of y. Therefore, x is less than or equal to 2 less
@@ -5220,6 +5413,7 @@ x < 3(—4) — 2 or, x < —14. Therefore, if the value of y is —4, the great
     topic: 'algebra',
     difficulty: 'hard',
     standardIds: ['A-SSE.2', 'F-BF.1', 'F-BF.3', 'F-IF.5', 'F-IF.7', 'F-IF.9', 'F-LE.1', 'F-LE.2', 'F-LE.5'],
+    images: ['/questions/af2ba762-1.jpg'],
     prompt: `According to data provided by the US Department of Energy, the average price per gallon of regular gasoline in the United States from September
 1, 2014, to December 1, 2014, is modeled by the function F defined below, where Fix) is the average price per gallon x months after September
 1.
@@ -5247,6 +5441,7 @@ difference in the average price from September 1, 2014, to December 1, 2014, is 
     topic: 'algebra',
     difficulty: 'hard',
     standardIds: ['A-CED.3', 'A-REI.10', 'A-SSE.1', 'A-SSE.2', 'F-IF.6', 'G-GPE.5'],
+    images: ['/questions/b9835972-1.jpg'],
     prompt: `In the xy-plane, line ? passes through the point (0, 0) and is parallel to the line represented by the equation y = 8x + 2. If line 2 also passes
 through the point (3, d), what is the value of d?`,
     correctAnswer: `24`,
@@ -5296,6 +5491,7 @@ Choices A, B, and C are incorrect. When Q = — >" a=0,ora= > the given system o
     topic: 'algebra',
     difficulty: 'hard',
     standardIds: ['A-REI.6', 'A-SSE.1'],
+    images: ['/questions/5e9b6079-1.jpg'],
     prompt: `y=7z+18
 One of the equations in a system of two linear equations is given. The system has no solution. Which equation could be the second equation in
 the system?`,
@@ -5328,6 +5524,7 @@ two lines are not distinct. Therefore, the corresponding system of equations has
     topic: 'algebra',
     difficulty: 'hard',
     standardIds: ['A-REI.6', 'A-SSE.1'],
+    images: ['/questions/52cb8ea4-1.jpg'],
     prompt: `Tx—-5y=4
 
 4x-8y=9
@@ -5400,6 +5597,7 @@ Choices A, B, and D are incorrect because the slopes of the lines in these graph
     topic: 'algebra',
     difficulty: 'hard',
     standardIds: ['A-REI.6', 'A-SSE.1'],
+    images: ['/questions/d7bf55e1-1.jpg'],
     prompt: `A movie theater sells two types of tickets, adult tickets for $12 and child tickets for $8. If the theater sold 30 tickets for a total of $300, how
 much, in dollars, was spent on adult tickets? (Disregard the $ sign when gridding your answer.)`,
     correctAnswer: `180`,
@@ -5421,6 +5619,7 @@ each child ticket, 4a = 60, and it follows that 12a = 180.`,
     topic: 'algebra',
     difficulty: 'hard',
     standardIds: ['A-REI.1', 'A-SSE.1', 'A-SSE.2'],
+    images: ['/questions/771bd0ca-1.jpg'],
     prompt: `5(t + 3) — 7(t + 3) = 38
 
 What value of tis the solution to the given equation?`,
@@ -5434,6 +5633,7 @@ What value of tis the solution to the given equation?`,
     topic: 'algebra',
     difficulty: 'hard',
     standardIds: ['A-SSE.2', 'F-BF.1', 'F-BF.3', 'F-IF.5', 'F-IF.7', 'F-IF.9', 'F-LE.1', 'F-LE.2', 'F-LE.5'],
+    images: ['/questions/a309803e-1.jpg'],
     prompt: `One gallon of paint will cover 220 square feet of a surface. A room has a total wall area of w square feet. Which equation represents the total
 
 amount of paint P, in gallons, needed to paint the walls of the room twice?`,
@@ -5467,6 +5667,7 @@ Choice D is incorrect and may result from conceptual or calculation errors.`,
     topic: 'algebra',
     difficulty: 'hard',
     standardIds: ['A-CED.3', 'A-SSE.1'],
+    images: ['/questions/55ea82f3-1.jpg'],
     prompt: `A team hosting an event to raise money for new uniforms plans to sell at least 140 tickets before this event and at least 220 tickets during this
 event to raise a total of at least $5,820 from all tickets sold. The price of a ticket during this event is $3 less than the price of a ticket before this
 event. Which inequality represents this situation, where z is the price, in dollars, of a ticket sold during this event?`,
@@ -5496,6 +5697,7 @@ price of a ticket during the event.`,
     topic: 'algebra',
     difficulty: 'hard',
     standardIds: ['A-SSE.2', 'F-BF.1', 'F-BF.3', 'F-IF.5', 'F-IF.7', 'F-IF.9', 'F-LE.1', 'F-LE.2', 'F-LE.5'],
+    images: ['/questions/6989c80a-1.jpg'],
     prompt: `F(a) = 3(# — 273.15) + 32
 
 The function F' gives the temperature, in degrees Fahrenheit, that corresponds to a temperature of x kelvins. If a temperature increased by 2.10
@@ -5528,6 +5730,7 @@ Choice D is incorrect and may result from conceptual or calculation errors.`,
     topic: 'algebra',
     difficulty: 'hard',
     standardIds: ['A-CED.3', 'A-SSE.1'],
+    images: ['/questions/e8f9e117-1.jpg'],
     prompt: `I= V
 R
 The formula above is Ohm's law for an electric circuit with current I, in amperes, potential difference V, in volts, and resistance R, in ohms. A
@@ -5547,6 +5750,7 @@ be a whole number less than 20.833, the greatest number of batteries that can be
     topic: 'algebra',
     difficulty: 'hard',
     standardIds: ['A-SSE.2', 'F-BF.1', 'F-BF.3', 'F-IF.5', 'F-IF.7', 'F-IF.9', 'F-LE.1', 'F-LE.2', 'F-LE.5'],
+    images: ['/questions/a7e2859a-1.jpg'],
     prompt: `The cost of renting a large canopy tent for up to 10 days is $430 for the first day and $215 for each additional day. Which of the following
 
 equations gives the cost y, in dollars, of renting the tent for a days, where z is a positive integer and x < 10?`,
@@ -5581,6 +5785,7 @@ Choice D is incorrect. This equation represents a situation where the cost of re
     topic: 'algebra',
     difficulty: 'hard',
     standardIds: ['A-REI.6', 'A-SSE.1'],
+    images: ['/questions/f718c9cf-1.jpg'],
     prompt: `5a + 14y = 45
 10x + Ty = 27
 The solution to the given system of equations is (x, y). What is the value of xy?`,
@@ -5598,6 +5803,7 @@ ryis (24) (3), or 2. Note that 9/5 and 1.8 are examples of ways to enter a corre
     topic: 'algebra',
     difficulty: 'hard',
     standardIds: ['A-CED.3', 'A-REI.10', 'A-SSE.1', 'A-SSE.2', 'F-IF.6', 'G-GPE.5'],
+    images: ['/questions/cc3e9528-1.jpg'],
     prompt: `The graph of 9% — 10y = 19 is translated down 4 units in the xy-plane. What is the x-coordinate of the x-intercept of the resulting graph?`,
     correctAnswer: `59/9,6.555,6.556`,
     rationale: `The correct answer is 2. When the graph of an equation in the form Az + By = C, where A, B, and C are constants, is translated down k
@@ -5614,6 +5820,7 @@ Note that 59/9, 6.555, and 6.556 are examples of ways to enter a correct answer.
     topic: 'algebra',
     difficulty: 'hard',
     standardIds: ['A-REI.1', 'A-SSE.1', 'A-SSE.2'],
+    images: ['/questions/aee9fd2d-1.jpg'],
     prompt: `If ais = = the value of z + 6 is between which of the following pairs of values?`,
     choices: [
       `—7 and —3`,
@@ -5635,6 +5842,7 @@ Choice D is incorrect and may result from conceptual or calculation errors.`,
     topic: 'algebra',
     difficulty: 'hard',
     standardIds: ['A-CED.3', 'A-REI.1', 'A-REI.10', 'A-SSE.1', 'A-SSE.2', 'F-IF.6', 'G-GPE.5'],
+    images: ['/questions/0366d965-1.jpg'],
     prompt: `L12 | on |
 The table above shows the coordinates of three points on a line in the xy-plane, where k and n are constants. If the slope of the line is 2, what is
 the value of K+?`,
@@ -5683,6 +5891,7 @@ Choices A, B, and C are incorrect and may result from conceptual and computation
     topic: 'algebra',
     difficulty: 'hard',
     standardIds: ['A-CED.3', 'A-REI.10', 'A-SSE.1', 'A-SSE.2', 'F-IF.6', 'G-GPE.5'],
+    images: ['/questions/2d54c272-1.jpg'],
     prompt: `5G + 45R = 380
 Ata school fair, students can win colored tokens that are worth a different number of points depending on the color. One student won G green
 tokens and Rred tokens worth a total of 380 points. The given equation represents this situation. How many more points is a red token worth
@@ -5701,6 +5910,7 @@ token.`,
     topic: 'algebra',
     difficulty: 'hard',
     standardIds: ['A-REI.6', 'A-SSE.1'],
+    images: ['/questions/1e0a46e4-1.jpg'],
     prompt: `Which system of linear equations has no solution?`,
     choices: [
       `—22 + 3y = —9
@@ -5731,6 +5941,7 @@ many solutions, rather than no solution.`,
     topic: 'algebra',
     difficulty: 'hard',
     standardIds: ['A-REI.6', 'A-SSE.1'],
+    images: ['/questions/1e11190a-1.jpg'],
     prompt: `Store A sells raspberries for $5.50 per pint and blackberries for $3.00 per pint. Store B sells raspberries for $6.50 per pint and blackberries for
 $8.00 per pint. A certain purchase of raspberries and blackberries would cost $37.00 at Store A or $66.00 at Store B. How many pints of
 blackberries are in this purchase?`,
@@ -5762,6 +5973,7 @@ raspberries, not blackberries, in the purchase.`,
     topic: 'algebra',
     difficulty: 'hard',
     standardIds: ['A-CED.3', 'A-SSE.1'],
+    images: ['/questions/68c5c81a-1.jpg'],
     prompt: `lla + 14y < 115
 
 Anthony will spend at most $115 to purchase x small cheese pizzas and y large cheese pizzas for a team dinner. The given inequality represents
@@ -5794,6 +6006,7 @@ Choice D is incorrect. This is the best interpretation of 112, not 14y.`,
     topic: 'algebra',
     difficulty: 'hard',
     standardIds: ['A-CED.3', 'A-SSE.1'],
+    images: ['/questions/b8e73b5b-1.jpg'],
     prompt: `Ken is working this summer as part of a crew on a farm. He earned $8 per hour for the first 10 hours he worked this week. Because of his
 performance, his crew leader raised his salary to $10 per hour for the rest of the week. Ken saves 90% of his earnings from each week. What is
 the least number of hours he must work the rest of the week to save at least $270 for the week?`,
@@ -5821,6 +6034,7 @@ saves only 90% of his earnings each week, he would save even less than $240 for 
     topic: 'algebra',
     difficulty: 'hard',
     standardIds: ['A-CED.3', 'A-SSE.1'],
+    images: ['/questions/830120b0-1.jpg'],
     prompt: `y>2x-1
 2x>5
 Which of the following consists of the y-coordinates of all the points that satisfy the system of inequalities above?`,
@@ -5850,6 +6064,7 @@ second inequality gives X > 7`,
     topic: 'algebra',
     difficulty: 'hard',
     standardIds: ['A-CED.3', 'A-REI.10', 'A-SSE.1', 'A-SSE.2', 'F-IF.6', 'G-GPE.5'],
+    images: ['/questions/c4ea43ef-1.jpg'],
     prompt: `2 10
 3
 fm _
@@ -5885,6 +6100,7 @@ which is false. Therefore, (1 6.0) doesn't satisfy the equation, and so the valu
     topic: 'algebra',
     difficulty: 'hard',
     standardIds: ['A-REI.6', 'A-SSE.1'],
+    images: ['/questions/fb5e7f59-1.jpg'],
     prompt: `—2 — wy = —337
 22 — wy = 47
 In the given system of equations, wis a constant. In the xy-plane, the graphs of these equations intersect at the point (q, 19), where qis a
@@ -5904,6 +6120,7 @@ equation yields —57w = —627. Dividing both sides of this equation by —57 y
     topic: 'algebra',
     difficulty: 'hard',
     standardIds: ['A-CED.3', 'A-REI.10', 'A-SSE.1', 'A-SSE.2', 'F-IF.6', 'G-GPE.5'],
+    images: ['/questions/cb58833c-1.jpg'],
     prompt: `a 4 4 ; ; ; ; ; ;
 The line with the equation 5* + BY = 1 is graphed in the xy-plane. What is the x-coordinate of the x-intercept of the line?`,
     correctAnswer: `1.25`,
@@ -5919,6 +6136,7 @@ The correct answer is 1.25. The y-coordinate of the x-intercept is 0, so 0 can b
     topic: 'algebra',
     difficulty: 'hard',
     standardIds: ['A-SSE.2', 'F-BF.1', 'F-BF.3', 'F-IF.5', 'F-IF.7', 'F-IF.9', 'F-LE.1', 'F-LE.2', 'F-LE.5'],
+    images: ['/questions/daad7c32-1.jpg'],
     prompt: `An object hangs from a spring. The formula & = 30 + 2W relates the length , in centimeters, of the spring to the weight w, in newtons, of the
 
 object. Which of the following describes the meaning of the 2 in this context?`,
@@ -5943,6 +6161,7 @@ stretched. Choice C is incorrect because this describes the value w.`,
     topic: 'algebra',
     difficulty: 'hard',
     standardIds: ['A-REI.1', 'A-SSE.1', 'A-SSE.2'],
+    images: ['/questions/3f8a701b-1.jpg'],
     prompt: `The equation 9x +5 = alx + b), where a and b are constants, has no solutions. Which of the following must be true?
 .a=9
 I.b=5
@@ -5976,6 +6195,7 @@ That is, b might be 5, but b isn’t required to be 5.`,
     topic: 'algebra',
     difficulty: 'hard',
     standardIds: ['A-SSE.2', 'F-BF.1', 'F-BF.3', 'F-IF.5', 'F-IF.7', 'F-IF.9', 'F-LE.1', 'F-LE.2', 'F-LE.5'],
+    images: ['/questions/023c0a8d-1.jpg'],
     prompt: `For the function f, if Ff (3x) = X —6 for all values of x, what is the value of £(6) ?`,
     choices: [
       `—6`,
@@ -6000,6 +6220,7 @@ equation; it's not the value of (6).`,
     topic: 'algebra',
     difficulty: 'hard',
     standardIds: ['A-CED.3', 'A-REI.10', 'A-SSE.1', 'A-SSE.2', 'F-IF.6', 'G-GPE.5'],
+    images: ['/questions/a7a14e87-1.jpg'],
     prompt: `In the xy-plane, line k is defined by X + ¥ = 0. Line j is perpendicular to line k, and the y-intercept of line j is (0,3). Which of the following is an
 equation of line j ?`,
     choices: [
@@ -6022,6 +6243,7 @@ Choices A, B, and C are incorrect and may result from conceptual or calculation 
     topic: 'algebra',
     difficulty: 'hard',
     standardIds: ['A-REI.1', 'A-SSE.1', 'A-SSE.2'],
+    images: ['/questions/429fb7c0-1.jpg'],
     prompt: `What value of t is the solution to the equation 0.8¢ — 0.46 = 8(t — 0.001) + 1.9?`,
     correctAnswer: `-.3266,-.3267,-49/150`,
     rationale: `The correct answer is —.3267. Applying the distributive property to the right-hand side of the given equation yields 0.8¢ — 0.46 = 8t — 0.008
@@ -6035,6 +6257,7 @@ approximately —0.32667. Note that -.3267, -.3266, -0.326, and -0.327 are examp
     topic: 'algebra',
     difficulty: 'hard',
     standardIds: ['A-REI.1', 'A-SSE.1', 'A-SSE.2'],
+    images: ['/questions/f5ff91b2-1.jpg'],
     prompt: `If af = =, the value of z — 5 is between which of the following pairs of values?`,
     choices: [
       `—9 and —7`,
@@ -6056,6 +6279,7 @@ Choice D is incorrect and may result from conceptual or calculation errors.`,
     topic: 'algebra',
     difficulty: 'hard',
     standardIds: ['A-CED.3', 'A-REI.10', 'A-SSE.1', 'A-SSE.2', 'F-IF.6', 'G-GPE.5'],
+    images: ['/questions/a1fd2304-1.jpg'],
     prompt: `How many liters of a 25% saline solution must be added to 3 liters of a 10% saline solution to obtain a 15% saline solution?`,
     correctAnswer: `1.5`,
     rationale: `The correct answer is 1.5. The total amount, in liters, of a saline solution can be expressed as the liters of each type of saline solution multiplied
@@ -6071,6 +6295,7 @@ equation by 0.10 yields X = 1.5. Note that 1.5 and 3/2 are examples of ways to e
     topic: 'algebra',
     difficulty: 'hard',
     standardIds: ['A-REI.1', 'A-SSE.1', 'A-SSE.2'],
+    images: ['/questions/628300a9-1.jpg'],
     prompt: `Ascience teacher is preparing the 5 stations of a science laboratory. Each station will have either Experiment A materials or Experiment B
 materials, but not both. Experiment A requires 6 teaspoons of salt, and Experiment B requires 4 teaspoons of salt. If x is the number of stations
 that will be set up for Experiment A and the remaining stations will be set up for Experiment B, which of the following expressions represents the
@@ -6094,6 +6319,7 @@ Choices A, B, and D are incorrect and may be the result of not understanding the
     topic: 'algebra',
     difficulty: 'hard',
     standardIds: ['A-SSE.2', 'F-BF.3', 'F-IF.5', 'F-IF.7', 'F-IF.9', 'F-LE.1', 'F-LE.2', 'F-LE.5'],
+    images: ['/questions/0bd33265-1.jpg'],
     prompt: `The equation h = Ser e7. 15) + 32 gives the corresponding temperature h, in degrees Fahrenheit, of any substance that has a temperature of v
 kelvins, where v > 0. If a substance has a temperature of 467.33 degrees Fahrenheit, what is the corresponding temperature, in kelvins, of this
 substance?`,
@@ -6111,6 +6337,7 @@ is 515.`,
     topic: 'algebra',
     difficulty: 'hard',
     standardIds: ['A-SSE.2', 'F-BF.1', 'F-BF.3', 'F-IF.5', 'F-IF.7', 'F-IF.9', 'F-LE.1', 'F-LE.2', 'F-LE.5'],
+    images: ['/questions/bbf9e5ce-1.jpg'],
     prompt: `For groups of 25 or more people, a museum charges $21 per person for the first 25 people and $14 for each additional person. Which function f
 
 gives the total charge, in dollars, for a tour group with n people, where n > 25?`,
