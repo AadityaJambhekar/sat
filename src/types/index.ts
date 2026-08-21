@@ -42,15 +42,5 @@ export interface ProgressState {
   xp: number
   streakDays: number
   lastActiveDate: string | null
-  mockScores: MockResult[]
   bookmarked: string[]
-}
-
-export interface MockResult {
-  id: string
-  date: number
-  correct: number
-  total: number
-  scaledScore: number
-  durationMs: number
 }

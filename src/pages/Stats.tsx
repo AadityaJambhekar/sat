@@ -77,42 +77,6 @@ export default function Stats() {
           )
         })}
       </div>
-
-      <h2 className="mt-8 text-sm font-semibold uppercase tracking-wide" style={{ color: 'var(--text-muted)' }}>
-        Mock test history
-      </h2>
-      {progress.mockScores.length === 0 ? (
-        <p className="mt-2 text-sm" style={{ color: 'var(--text-muted)' }}>
-          No mock tests taken yet.
-        </p>
-      ) : (
-        <div className="mt-3 overflow-hidden rounded-xl border" style={{ borderColor: 'var(--border)' }}>
-          <table className="w-full text-left text-sm">
-            <thead>
-              <tr style={{ background: 'var(--surface-2)', color: 'var(--text-muted)' }}>
-                <th className="px-3 py-2 font-medium">Date</th>
-                <th className="px-3 py-2 font-medium">Score</th>
-                <th className="px-3 py-2 font-medium">Correct</th>
-                <th className="px-3 py-2 font-medium">Duration</th>
-              </tr>
-            </thead>
-            <tbody>
-              {[...progress.mockScores].reverse().map((m) => (
-                <tr key={m.id} className="border-t" style={{ borderColor: 'var(--border)', color: 'var(--text)' }}>
-                  <td className="px-3 py-2">{new Date(m.date).toLocaleDateString()}</td>
-                  <td className="px-3 py-2 font-semibold" style={{ color: 'var(--brand)' }}>
-                    {m.scaledScore}
-                  </td>
-                  <td className="px-3 py-2">
-                    {m.correct}/{m.total}
-                  </td>
-                  <td className="px-3 py-2">{Math.round(m.durationMs / 60000)} min</td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
-      )}
     </div>
   )
 }

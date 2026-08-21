@@ -7,7 +7,6 @@ import Scratchpad from './Scratchpad'
 const navItems = [
   { to: '/', label: 'Dashboard', icon: '🏠', end: true },
   { to: '/practice', label: 'Practice', icon: '🎯', end: false },
-  { to: '/mock', label: 'Mock Test', icon: '⏱️', end: false },
   { to: '/formulas', label: 'Formula Sheet', icon: '📐', end: false },
   { to: '/stats', label: 'Progress', icon: '📊', end: false },
 ]

@@ -38,7 +38,7 @@ export default function Dashboard() {
         ))}
       </div>
 
-      <div className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-3">
+      <div className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2">
         <Link
           to="/practice"
           className="rounded-xl border p-5 transition hover:-translate-y-0.5 hover:shadow-md"
@@ -50,19 +50,6 @@ export default function Dashboard() {
           </div>
           <p className="mt-1 text-xs" style={{ color: 'var(--text-muted)' }}>
             Drill by domain with instant feedback and full explanations.
-          </p>
-        </Link>
-        <Link
-          to="/mock"
-          className="rounded-xl border p-5 transition hover:-translate-y-0.5 hover:shadow-md"
-          style={{ background: 'var(--surface)', borderColor: 'var(--border)' }}
-        >
-          <div className="text-2xl">⏱️</div>
-          <div className="mt-2 font-semibold" style={{ color: 'var(--text)' }}>
-            Take a Mock Test
-          </div>
-          <p className="mt-1 text-xs" style={{ color: 'var(--text-muted)' }}>
-            Timed, exam-like conditions with a scaled score estimate.
           </p>
         </Link>
         <Link

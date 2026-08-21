@@ -1,11 +1,10 @@
 import { createContext, useContext, useEffect, useMemo, useState, type ReactNode } from 'react'
-import type { AttemptRecord, MockResult, ProgressState } from '../types'
+import type { AttemptRecord, ProgressState } from '../types'
 import { emptyProgress, loadProgress, saveProgress } from '../lib/storage'
 
 interface ProgressApi {
   progress: ProgressState
   recordAttempt: (a: AttemptRecord) => void
-  recordMock: (m: MockResult) => void
   toggleBookmark: (questionId: string) => void
   resetProgress: () => void
 }
@@ -42,8 +41,6 @@ export function ProgressProvider({ children }: { children: ReactNode }) {
             lastActiveDate: today,
           }
         }),
-      recordMock: (m) =>
-        setProgress((prev) => ({ ...prev, mockScores: [...prev.mockScores, m], xp: prev.xp + 50 })),
       toggleBookmark: (questionId) =>
         setProgress((prev) => ({
           ...prev,

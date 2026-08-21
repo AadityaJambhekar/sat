@@ -27,7 +27,6 @@ export function emptyProgress(): ProgressState {
     xp: 0,
     streakDays: 0,
     lastActiveDate: null,
-    mockScores: [],
     bookmarked: [],
   }
 }
