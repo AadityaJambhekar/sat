@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import FloatingPanel from './FloatingPanel'
 import { useTools } from '../hooks/useTools'
+import { CalculatorIcon } from './Icons'
 
 declare global {
   interface Window {
@@ -64,7 +65,6 @@ function CalculatorBody() {
   if (failed) {
     return (
       <div className="flex h-full w-full flex-col items-center justify-center gap-2 p-6 text-center text-sm" style={{ color: 'var(--text-muted)' }}>
-        <span className="text-2xl">📡</span>
         Couldn't load the calculator. Check your internet connection and reopen this panel.
       </div>
     )
@@ -79,7 +79,7 @@ export default function DesmosCalculator() {
   return (
     <FloatingPanel
       title="Graphing Calculator"
-      icon={<span>📈</span>}
+      icon={<CalculatorIcon width={16} height={16} />}
       onClose={closeCalc}
       width={420}
       height={520}

@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import FloatingPanel from './FloatingPanel'
 import { useTools } from '../hooks/useTools'
+import { PencilIcon } from './Icons'
 
 const COLORS = ['#17172b', '#dc2626', '#2563eb', '#16a34a', '#d97706']
 
@@ -125,7 +126,7 @@ function ScratchpadBody() {
               color: tool === t ? 'white' : 'var(--text)',
             }}
           >
-            {t === 'pen' ? '✎ Pen' : t === 'highlighter' ? '🖊 Highlight' : '⌫ Erase'}
+            {t === 'pen' ? 'Pen' : t === 'highlighter' ? 'Highlight' : 'Erase'}
           </button>
         ))}
         <div className="mx-1 h-5 w-px" style={{ background: 'var(--border)' }} />
@@ -167,7 +168,7 @@ export default function Scratchpad() {
   return (
     <FloatingPanel
       title="Scratchpad"
-      icon={<span>📝</span>}
+      icon={<PencilIcon width={16} height={16} />}
       onClose={closeScratchpad}
       width={440}
       height={480}

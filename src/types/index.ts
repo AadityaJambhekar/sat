@@ -13,6 +13,8 @@ interface QuestionBase {
   prompt: string
   rationale: string
   standardIds?: string[]
+  /** Cropped page image(s) from the original PDF, showing the question exactly as typeset. */
+  images?: string[]
 }
 
 export interface McqQuestion extends QuestionBase {

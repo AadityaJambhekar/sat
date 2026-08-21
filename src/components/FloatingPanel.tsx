@@ -1,4 +1,5 @@
 import { useRef, useState, type ReactNode } from 'react'
+import { CloseIcon } from './Icons'
 
 interface Props {
   title: string
@@ -59,7 +60,7 @@ export default function FloatingPanel({ title, icon, onClose, children, initial,
           style={{ color: 'var(--text-muted)' }}
           aria-label={`Close ${title}`}
         >
-          ✕
+          <CloseIcon />
         </button>
       </div>
       <div className="min-h-0 flex-1">{children}</div>

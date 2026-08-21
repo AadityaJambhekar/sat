@@ -3,20 +3,16 @@ import { useNavigate } from 'react-router-dom'
 import { TOPIC_LABELS, TOPICS, countByTopic } from '../lib/questionBank'
 import { questions } from '../data/questions'
 import { useProgress } from '../hooks/useProgress'
+import { ShuffleIcon, StarIcon } from '../components/Icons'
 import type { MathTopic } from '../types'
 
-const TOPIC_ICONS: Record<MathTopic, string> = {
-  algebra: '🧮',
-  'advanced-math': '📈',
-  'data-analysis': '📊',
-  'geometry-trig': '📐',
-}
+type SessionLength = number | 'all'
 
 export default function Practice() {
   const navigate = useNavigate()
   const { progress } = useProgress()
   const counts = useMemo(() => countByTopic(), [])
-  const [numQuestions, setNumQuestions] = useState(10)
+  const [numQuestions, setNumQuestions] = useState<SessionLength>('all')
 
   const topicAccuracy = useMemo(() => {
     const acc: Record<string, { correct: number; total: number }> = {}
@@ -39,7 +35,7 @@ export default function Practice() {
       </h1>
       <p className="mt-1 text-sm" style={{ color: 'var(--text-muted)' }}>
         {questions.length} official Hard-difficulty SAT Math questions, pulled straight from the College Board
-        Question Bank. Pick a domain to drill, or mix everything together.
+        Question Bank. Pick a domain to drill, or work through everything in one sitting.
       </p>
 
       <div className="mt-5 flex items-center gap-3">
@@ -48,10 +44,11 @@ export default function Practice() {
         </label>
         <select
           value={numQuestions}
-          onChange={(e) => setNumQuestions(Number(e.target.value))}
+          onChange={(e) => setNumQuestions(e.target.value === 'all' ? 'all' : Number(e.target.value))}
           className="rounded-lg border px-3 py-1.5 text-sm outline-none"
           style={{ background: 'var(--surface)', borderColor: 'var(--border)', color: 'var(--text)' }}
         >
+          <option value="all">All questions</option>
           {[5, 10, 15, 20].map((n) => (
             <option key={n} value={n}>
               {n} questions
@@ -68,31 +65,28 @@ export default function Practice() {
             <button
               key={topic}
               onClick={() => start(topic)}
-              className="flex items-start gap-4 rounded-xl border p-5 text-left transition hover:-translate-y-0.5 hover:shadow-md"
+              className="flex flex-col items-start rounded-xl border p-5 text-left transition hover:-translate-y-0.5 hover:shadow-md"
               style={{ background: 'var(--surface)', borderColor: 'var(--border)' }}
             >
-              <div className="text-3xl">{TOPIC_ICONS[topic]}</div>
-              <div className="min-w-0 flex-1">
-                <div className="font-semibold" style={{ color: 'var(--text)' }}>
-                  {TOPIC_LABELS[topic]}
-                </div>
-                <div className="mt-0.5 text-xs" style={{ color: 'var(--text-muted)' }}>
-                  {counts[topic]} questions available
-                </div>
-                {pct !== null && (
-                  <div className="mt-2 h-1.5 w-full overflow-hidden rounded-full" style={{ background: 'var(--surface-2)' }}>
-                    <div
-                      className="h-full rounded-full"
-                      style={{ width: `${pct}%`, background: pct >= 70 ? 'var(--good)' : pct >= 40 ? 'var(--warn)' : 'var(--bad)' }}
-                    />
-                  </div>
-                )}
-                {pct !== null && (
-                  <div className="mt-1 text-[11px]" style={{ color: 'var(--text-muted)' }}>
-                    {pct}% accuracy · {stats!.total} attempted
-                  </div>
-                )}
+              <div className="font-semibold" style={{ color: 'var(--text)' }}>
+                {TOPIC_LABELS[topic]}
               </div>
+              <div className="mt-0.5 text-xs" style={{ color: 'var(--text-muted)' }}>
+                {counts[topic]} questions available
+              </div>
+              {pct !== null && (
+                <div className="mt-2 h-1.5 w-full overflow-hidden rounded-full" style={{ background: 'var(--surface-2)' }}>
+                  <div
+                    className="h-full rounded-full"
+                    style={{ width: `${pct}%`, background: pct >= 70 ? 'var(--good)' : pct >= 40 ? 'var(--warn)' : 'var(--bad)' }}
+                  />
+                </div>
+              )}
+              {pct !== null && (
+                <div className="mt-1 text-[11px]" style={{ color: 'var(--text-muted)' }}>
+                  {pct}% accuracy · {stats!.total} attempted
+                </div>
+              )}
             </button>
           )
         })}
@@ -100,19 +94,21 @@ export default function Practice() {
 
       <div className="mt-6 flex flex-wrap gap-3">
         <button
-          onClick={() => start('all')}
-          className="rounded-lg px-4 py-2.5 text-sm font-semibold text-white transition hover:opacity-90"
+          onClick={() => navigate('/practice/session', { state: { topic: 'all', numQuestions: 'all' } })}
+          className="flex items-center gap-2 rounded-lg px-4 py-2.5 text-sm font-semibold text-white transition hover:opacity-90"
           style={{ background: 'var(--brand)' }}
         >
-          🎲 Mixed practice (all domains)
+          <ShuffleIcon width={16} height={16} />
+          Practice all {questions.length} questions
         </button>
         <button
           onClick={() => start('bookmarked')}
           disabled={progress.bookmarked.length === 0}
-          className="rounded-lg border px-4 py-2.5 text-sm font-semibold transition disabled:opacity-40"
+          className="flex items-center gap-2 rounded-lg border px-4 py-2.5 text-sm font-semibold transition disabled:opacity-40"
           style={{ borderColor: 'var(--border)', color: 'var(--text)', background: 'var(--surface)' }}
         >
-          ★ Review bookmarked ({progress.bookmarked.length})
+          <StarIcon width={16} height={16} />
+          Review bookmarked ({progress.bookmarked.length})
         </button>
       </div>
     </div>

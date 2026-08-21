@@ -7,7 +7,7 @@ import type { MathTopic } from '../types'
 
 interface SessionState {
   topic: MathTopic | 'all' | 'bookmarked'
-  numQuestions: number
+  numQuestions: number | 'all'
 }
 
 export default function PracticeSession() {
@@ -22,7 +22,8 @@ export default function PracticeSession() {
       ? allQuestions().filter((q) => progress.bookmarked.includes(q.id))
       : questionsByTopic(state.topic)
     base = shuffle(base)
-    return state.topic === 'bookmarked' ? base : base.slice(0, state.numQuestions)
+    if (state.topic === 'bookmarked' || state.numQuestions === 'all') return base
+    return base.slice(0, state.numQuestions)
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [])
 
@@ -52,8 +53,7 @@ export default function PracticeSession() {
     const pct = Math.round((correct / results.length) * 100)
     return (
       <div className="mx-auto max-w-md animate-fade-in px-4 py-16 text-center">
-        <div className="text-5xl">{pct >= 80 ? '🎉' : pct >= 50 ? '👍' : '💪'}</div>
-        <h1 className="mt-4 text-2xl font-bold" style={{ color: 'var(--text)' }}>
+        <h1 className="text-2xl font-bold" style={{ color: 'var(--text)' }}>
           {correct} / {results.length} correct
         </h1>
         <p className="mt-1 text-sm" style={{ color: 'var(--text-muted)' }}>

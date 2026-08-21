@@ -1,7 +1,9 @@
 import { useState } from 'react'
 import type { Question } from '../types'
 import { useProgress } from '../hooks/useProgress'
+import { useTools } from '../hooks/useTools'
 import { TOPIC_LABELS } from '../lib/questionBank'
+import { CalculatorIcon, CheckCircleIcon, PencilIcon, StarIcon, XCircleIcon } from './Icons'
 
 interface Props {
   question: Question
@@ -37,6 +39,7 @@ function gridInMatches(input: string, correct: string): boolean {
 
 export default function QuestionCard({ question, index, total, onAnswered, onNext, hideImmediateFeedback }: Props) {
   const { progress, toggleBookmark } = useProgress()
+  const { toggleCalc, toggleScratchpad } = useTools()
   const [selected, setSelected] = useState<number | null>(null)
   const [gridValue, setGridValue] = useState('')
   const [submitted, setSubmitted] = useState(false)
@@ -77,21 +80,54 @@ export default function QuestionCard({ question, index, total, onAnswered, onNex
         <span>
           Question {index + 1} of {total} · {TOPIC_LABELS[question.topic]}
         </span>
-        <button onClick={() => toggleBookmark(question.id)} className="text-lg leading-none" aria-label="bookmark">
-          {bookmarked ? '★' : '☆'}
-        </button>
+        <div className="flex items-center gap-3">
+          <button
+            onClick={toggleCalc}
+            className="flex items-center gap-1 rounded-md px-2 py-1 hover:bg-black/5 dark:hover:bg-white/5"
+            style={{ color: 'var(--text-muted)' }}
+            aria-label="Open calculator"
+          >
+            <CalculatorIcon width={15} height={15} />
+            Calculator
+          </button>
+          <button
+            onClick={toggleScratchpad}
+            className="flex items-center gap-1 rounded-md px-2 py-1 hover:bg-black/5 dark:hover:bg-white/5"
+            style={{ color: 'var(--text-muted)' }}
+            aria-label="Open scratchpad"
+          >
+            <PencilIcon width={15} height={15} />
+            Scratchpad
+          </button>
+          <button
+            onClick={() => toggleBookmark(question.id)}
+            className="flex items-center"
+            style={{ color: bookmarked ? 'var(--brand)' : 'var(--text-muted)' }}
+            aria-label="Toggle bookmark"
+          >
+            <StarIcon filled={bookmarked} />
+          </button>
+        </div>
       </div>
 
       <div
         className="mt-3 rounded-xl border p-5"
         style={{ background: 'var(--surface)', borderColor: 'var(--border)' }}
       >
-        <pre
-          className="whitespace-pre-wrap font-sans text-[15px] leading-relaxed"
-          style={{ color: 'var(--text)', fontFamily: 'inherit' }}
-        >
-          {question.prompt}
-        </pre>
+        {question.images && question.images.length > 0 ? (
+          <div className="overflow-hidden rounded-lg border" style={{ borderColor: 'var(--border)' }}>
+            {question.images.map((src) => (
+              <img key={src} src={src} alt="Question, as it appears in the official question bank" className="block w-full" />
+            ))}
+          </div>
+        ) : (
+          <pre
+            className="whitespace-pre-wrap font-sans text-[15px] leading-relaxed"
+            style={{ color: 'var(--text)', fontFamily: 'inherit' }}
+          >
+            {question.prompt}
+          </pre>
+        )}
 
         {question.type === 'mcq' ? (
           <div className="mt-4 flex flex-col gap-2">
@@ -159,8 +195,9 @@ export default function QuestionCard({ question, index, total, onAnswered, onNex
               color: 'var(--text)',
             }}
           >
-            <div className="mb-1 font-semibold" style={{ color: correct ? 'var(--good)' : 'var(--bad)' }}>
-              {correct ? '✓ Correct' : '✗ Not quite'}
+            <div className="mb-1 flex items-center gap-1.5 font-semibold" style={{ color: correct ? 'var(--good)' : 'var(--bad)' }}>
+              {correct ? <CheckCircleIcon width={16} height={16} /> : <XCircleIcon width={16} height={16} />}
+              {correct ? 'Correct' : 'Not quite'}
             </div>
             <p className="whitespace-pre-wrap leading-relaxed" style={{ color: 'var(--text-muted)' }}>
               {question.rationale}
@@ -183,7 +220,7 @@ export default function QuestionCard({ question, index, total, onAnswered, onNex
               className="rounded-lg px-4 py-2 text-sm font-semibold text-white transition hover:opacity-90"
               style={{ background: 'var(--brand)' }}
             >
-              {index + 1 === total ? 'Finish' : 'Next question →'}
+              {index + 1 === total ? 'Finish' : 'Next question'}
             </button>
           )}
         </div>
